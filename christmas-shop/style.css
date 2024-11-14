@@ -1,3 +1,13 @@
+:root {
+    --Dark: rgba(24, 28, 41);
+    --Primary: rgba(255, 70, 70);
+    --Static-White: rgba(255, 255, 255);
+    --Static-White-40: rgba(255, 255, 255, 0.4);
+    --Content-Background: rgba(236, 243, 248);
+    --Tag-Purple: rgba(67, 97, 255);
+    --Tag-Green: rgba(6, 164, 79);
+    --Tag-Pink: rgba(255, 67, 247);
+}
 body {
     background-color: grey;
     font-size: 24px;
