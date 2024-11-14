@@ -8,8 +8,18 @@
     --Tag-Green: rgba(6, 164, 79);
     --Tag-Pink: rgba(255, 67, 247);
 }
-body {
+* {
     background-color: grey;
-    font-size: 24px;
     color: red;
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+}
+html, body {
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
