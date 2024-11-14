@@ -23,3 +23,32 @@ body {
     flex-direction: column;
     height: 100%;
 }
+.header-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--Static-White);
+    padding: 0 82px;
+    height: 64px;
+}
+.logo-box {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    max-width: 141px;
+    height: 40px;
+    padding: 0 20px;
+    gap: 8px;
+}
+.logo-text {
+    color: var(--Dark);
+    font-family: Montserrat;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.3; /* 15.6px */
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
