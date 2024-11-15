@@ -10,7 +10,7 @@
 }
 * {
     box-sizing: border-box;
-    background-color: rgb(148, 155, 166);
+    /* background-color: rgb(148, 155, 166); */
     color: red;
     margin: 0;
     padding: 0;
@@ -48,7 +48,7 @@ body {
 }
 .logo-text {
     color: var(--Dark);
-    font-family: Montserrat;
+    font-family: "Montserrat", sans-serif;
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
@@ -74,7 +74,7 @@ body {
 .nav-link {
     text-decoration: none;
     color: var(--Dark, #181C29);
-    font-family: Montserrat;
+    font-family: "Montserrat", sans-serif;
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
@@ -98,4 +98,54 @@ body {
     background-position: center, center;
     background-size: cover, cover;
     background-color: var(--Primary);
+}
+.hero-container {
+    display: flex;
+    max-width: 426px;
+    padding: 60px 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+.hero-text {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Allura";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1; /* 24px */
+    letter-spacing: 1.2px;
+}
+.hero-title {
+    color: var(--Static-White);
+    text-align: center;
+    /* Header 1 */
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.5; /* 48px */
+    letter-spacing: 5.76px;
+    text-transform: uppercase;
+}
+.hero-btn {
+    display: flex;
+    padding: 20px 32px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border-width: 0;
+    background: var(--Dark);
+    color: var(--Static-White);
+    text-align: center;
+    /* Action Small */
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.3; /* 15.6px */
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
 }
