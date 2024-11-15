@@ -216,3 +216,98 @@ body {
     flex-shrink: 0;
     background: url(../christmas-shop/assets/images/santa.png);
 }
+/* SLIDER */
+.slider {
+    display: flex;
+    padding: 60px 8px;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../christmas-shop/assets/images/bg-snow.png);
+    background-position: center;
+    background-size: cover;
+    background-color: var(--Primary);
+}
+.slider-caption {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Allura";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.0; /* 24px */
+    letter-spacing: 1.2px;
+}
+.slider-title {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 36.48px */
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+.slider-wrapper {
+    display: flex;
+    padding: 0;
+    width: 1276px;
+    object-fit: cover;
+    align-items: center;
+    gap: 20px;
+}
+.slider-text {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 80px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+}
+.slider-image {
+    display: flex;
+    width: 200px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    border-radius: 20px;
+    background: lightgray 50% / cover no-repeat;
+}
+.snowman {
+    background-image: url(../christmas-shop/assets/images/snowman.png);
+}
+.christmas-trees {
+    background-image: url(../christmas-shop/assets/images/christmas-trees.png);
+}
+.christmas-tree-ball {
+    background-image: url(../christmas-shop/assets/images/christmas-tree-ball.png);
+}
+.fairytale-house {
+    background-image: url(../christmas-shop/assets/images/fairytale-house.png);
+}
+.slider-btn-wrapper {
+    display: flex;
+    align-self: end;
+    margin-right: 74px;
+    align-items: center;
+    gap: 20px;
+    /* align-self: stretch; */
+}
+.slider-btn {
+    display: flex;
+    width: 56px;
+    height: 56px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid var(--Static-White-40);
+    background-color: var(--Primary);
+}
+.right {
+    border: 1px solid var(--Static-White);
+}
