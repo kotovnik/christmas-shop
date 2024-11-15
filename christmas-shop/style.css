@@ -10,7 +10,7 @@
 }
 * {
     box-sizing: border-box;
-    background-color: grey;
+    background-color: rgb(148, 155, 166);
     color: red;
     margin: 0;
     padding: 0;
@@ -89,12 +89,13 @@ body {
 .hero {
     display: flex;
     padding: 60px 8px;
+    border-radius: 20px 20px 0 0;
     flex-direction: column;
     align-items: center;
     width: 1440px;
     height: 524px;
-    background-image: url(../christmas-shop/assets/images/bg-ball.png);
-    background-position: center;
-    background-size: cover;
+    background-image: url(../christmas-shop/assets/images/bg-ball.png), url(../christmas-shop/assets/images/bg-snow.png);
+    background-position: center, center;
+    background-size: cover, cover;
     background-color: var(--Primary);
 }
