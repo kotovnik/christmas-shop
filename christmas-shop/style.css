@@ -345,7 +345,7 @@ body {
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
-.best-gifts-conteiner-cards {
+.best-gifts-container-cards {
     display: flex;
     padding: var(--Space-0, 0px);
     justify-content: center;
