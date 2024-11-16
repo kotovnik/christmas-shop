@@ -426,9 +426,84 @@ body {
     flex-direction: column;
     align-items: center;
     width: 1440px;
-    height: 668px;
+    /* height: 668px; */
     background-image: url(../christmas-shop/assets/images/bg-forest.png), url(../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
     background-size: cover, cover;
     background-color: var(--Primary);
+}
+.cta-container {
+    display: flex;
+    max-width: 426px;
+    padding: 120px 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* align-self: stretch; */
+}
+.cta-title {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 36.48px */
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+.cta-caption {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Allura";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.0; /* 24px */
+    letter-spacing: 1.2px;
+}
+.timer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 72px;
+    width: 344px;
+    padding: 8px 12px 12px;
+    align-items: center;
+    border-radius: 20px;
+    background: var(--Static-White-40);
+}
+.separator {
+    width: 1px;
+    height: 20px;
+    background: var(--Static-White-40);
+}
+.timer-wrap {
+    display: flex;
+    width: 80px;
+    flex-direction: column;
+    align-items: center;
+}
+.timer-digit {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 36.48px */
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+.timer-word {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.3; /* 15.6px */
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
 }
