@@ -311,3 +311,56 @@ body {
 .right {
     border: 1px solid var(--Static-White);
 }
+/* BEST GIFTS */
+.best-gifts {
+    display: flex;
+    padding: 60px 8px;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    gap: 12px;
+    background-image: url(../christmas-shop/assets/images/bg-snow.png);
+    background-position: center;
+    background-size: cover;
+    background-color: var(--Primary);
+}
+.best-gifts-caption {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Allura";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.0; /* 24px */
+    letter-spacing: 1.2px;
+}
+.best-gifts-title {
+    color: var(--Static-White);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 36.48px */
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+.best-gifts-conteiner-cards {
+    display: flex;
+    padding: var(--Space-0, 0px);
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 12px;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+.card {
+    display: flex;
+    width: 310px;
+    height: 342px;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    background: var(--Content-Background);
+}
