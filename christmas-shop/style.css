@@ -573,6 +573,7 @@ body {
     background: var(--Content-Background);
     width: 417px;
     gap: 12px;
+    text-decoration: none;
     /* flex: 1 0 0; */
 }
 .image-contact {
@@ -633,4 +634,5 @@ body {
     font-weight: 400;
     line-height: 1.0; /* 24px */
     letter-spacing: 1.2px;
+    text-decoration: none;
 }
