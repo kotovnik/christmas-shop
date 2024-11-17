@@ -219,6 +219,7 @@ body {
 /* SLIDER */
 .slider {
     display: flex;
+    overflow: hidden;
     padding: 60px 8px;
     gap: 20px;
     justify-content: center;
