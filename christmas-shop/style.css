@@ -528,6 +528,34 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    border-radius: 20px;
+    background: var(--Content-Background);
+    width: 417px;
     gap: 12px;
-    flex: 1 0 0;
+    /* flex: 1 0 0; */
+}
+.image-contact {
+
+}
+.contact-text {
+    color: var(--Dark);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 36.48px */
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+.contact-caption {
+    color: var(--Dark);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.52; /* 24.32px */
+    letter-spacing: 1.28px;
+    text-transform: uppercase;
 }
