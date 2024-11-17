@@ -1,3 +1,15 @@
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 400;
+    src: url(../christmas-shop/assets/fonts/Montserrat/static/Montserrat-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "Montserrat";
+    font-style: normal;
+    font-weight: 600;
+    src: url(../christmas-shop/assets/fonts/Montserrat/static/Montserrat-SemiBold.ttf) format("truetype");
+}
 :root {
     --Dark: rgba(24, 28, 41);
     --Primary: rgba(255, 70, 70);
@@ -42,7 +54,7 @@ body {
     justify-content: space-between;
     flex-direction: row;
     align-items: center;
-    max-width: 141px;
+    max-width: 145px;
     height: 40px;
     padding: 0 20px;
     gap: 8px;
@@ -105,7 +117,7 @@ body {
 }
 .hero-container {
     display: flex;
-    max-width: 426px;
+    max-width: 430px;
     padding: 60px 0;
     flex-direction: column;
     justify-content: center;
