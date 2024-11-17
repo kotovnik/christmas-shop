@@ -34,7 +34,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: var(--Static-White);
-    padding: 0 82px;
+    padding: 12px 82px;
     height: 64px;
 }
 .logo-box {
