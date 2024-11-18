@@ -19,6 +19,7 @@
 :root {
     --Dark: rgba(24, 28, 41);
     --Primary: rgba(255, 70, 70);
+    --Primary-10: rgba(255, 70, 70, 0.10);
     --Static-White: rgba(255, 255, 255);
     --Static-White-40: rgba(255, 255, 255, 0.4);
     --Content-Background: rgba(236, 243, 248);
@@ -60,10 +61,15 @@ body {
     justify-content: space-between;
     flex-direction: row;
     align-items: center;
-    max-width: 145px;
+    max-width: 142px;
     height: 40px;
-    padding: 0 20px;
+    padding: 8px 20px;
     gap: 8px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.logo-box:hover {
+    cursor: pointer;
 }
 .logo-text {
     color: var(--Dark);
@@ -79,21 +85,33 @@ body {
 .nav {
     display: flex;
     align-items: center;
-    padding: 12px 20px;
 }
 .nav-list {
     display: flex;
     list-style: none;
-    gap: 48px;
+    gap: 8px;
 }
 .nav-item {
     display: flex;
     cursor: pointer;
     text-align: center;
+    border-radius: 4px;
+    transition: all 0.5s ease-in-out;
+}
+.nav-item:hover {
+    cursor: pointer;
+    border-radius: 12px;
+    color: var(--Primary);
+    background: var(--Primary-10);
+    transition: all 0.5s ease-in-out;
+}
+.nav-item:hover .nav-link {
+    color: var(--Primary);
+    transition: all 0.5s ease-in-out;
 }
 .nav-link {
     text-decoration: none;
-    color: var(--Dark, #181C29);
+    color: var(--Dark);
     font-family: "Montserrat", sans-serif;
     font-size: 12px;
     font-style: normal;
@@ -101,6 +119,8 @@ body {
     line-height: 1.3; /* 15.6px */
     letter-spacing: 0.6px;
     text-transform: uppercase;
+    padding: 12px 20px;
+    transition: all 0.5s ease-in-out;
 }
 /* MAIN */
 .main {
@@ -162,7 +182,6 @@ body {
     background: var(--Dark);
     color: var(--Static-White);
     text-align: center;
-    /* Action Small */
     font-family: "Montserrat", sans-serif;
     font-size: 12px;
     font-style: normal;
@@ -170,6 +189,12 @@ body {
     line-height: 1.3; /* 15.6px */
     letter-spacing: 0.6px;
     text-transform: uppercase;
+    transition: all 0.5s ease-in-out;
+}
+.hero-btn:hover {
+    color: var(--Dark);
+    background: var(--Static-White);
+    transition: all 0.5s ease-in-out;
 }
 /* ABOUT */
 .about {
@@ -336,6 +361,18 @@ body {
     border-radius: 20px;
     border: 1px solid var(--Static-White-40);
     background-color: var(--Primary);
+    transition: all 0.5s ease-in-out;
+}
+.right:hover {
+    cursor: pointer;
+    border: 1px solid var(--Static-White);
+    background: var(--Static-White);
+    transition: all 0.5s ease-in-out;
+}
+.right:hover svg path {
+    cursor: pointer;
+    stroke: var(--Primary);
+    transition: all 0.5s ease-in-out;
 }
 .right {
     border: 1px solid var(--Static-White);
@@ -574,7 +611,16 @@ body {
     width: 417px;
     gap: 12px;
     text-decoration: none;
+    transition: all 0.5s ease-in-out;
     /* flex: 1 0 0; */
+}
+.contact-wrapper:hover .contact-text {
+    color: var(--Primary);
+    transition: all 0.5s ease-in-out;
+}
+.contact-wrapper:hover .contact-caption {
+    color: var(--Primary);
+    transition: all 0.5s ease-in-out;
 }
 .image-contact {
 
@@ -589,6 +635,7 @@ body {
     line-height: 1.52; /* 36.48px */
     letter-spacing: 3.84px;
     text-transform: uppercase;
+    transition: all 0.5s ease-in-out;
 }
 .contact-caption {
     color: var(--Dark);
@@ -600,6 +647,7 @@ body {
     line-height: 1.52; /* 24.32px */
     letter-spacing: 1.28px;
     text-transform: uppercase;
+    transition: all 0.5s ease-in-out;
 }
 .footer-box {
     display: flex;
@@ -613,8 +661,28 @@ body {
     flex-direction: row;
     justify-content: center;
     /* align-items: flex-start; */
+    /* padding: 8px; */
+    /* gap: 28px; */
+    gap: 12px;
+}
+.socials {
     padding: 8px;
-    gap: 28px;
+    height: 40px;
+    width: 40px;
+    transition: all 0.5s ease-in-out;
+}
+.socials:hover {
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+.socials path {
+    stroke: #181C29;
+    transition: all 0.5s ease-in-out;
+}
+.socials:hover path {
+    stroke: var(--Primary);
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
 }
 .footer-text {
     color: var(--Dark);
@@ -635,4 +703,9 @@ body {
     line-height: 1.0; /* 24px */
     letter-spacing: 1.2px;
     text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+.footer-caption:hover {
+    color: var(--Primary);
+    transition: all 0.5s ease-in-out;
 }
