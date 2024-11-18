@@ -208,9 +208,6 @@ body {
     align-items: center;
     align-self: stretch;
     gap: 20px;
-    background-image: url(../christmas-shop/assets/images/bg-snow.png);
-    background-position: center;
-    background-size: cover;
     background-color: var(--Primary);
 }
 .best-gifts-title-wrapper {
