@@ -122,6 +122,15 @@ body {
     padding: 12px 20px;
     transition: all 0.5s ease-in-out;
 }
+.nav-item-gifts {
+    pointer-events: none;
+    cursor: default;
+    border-radius: 12px;
+    background: var(--Primary-10);
+}
+.nav-item-gifts>a {
+    color: var(--Primary);
+}
 /* MAIN */
 .main {
     border-radius: 20px;
