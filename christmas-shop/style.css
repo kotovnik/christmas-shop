@@ -124,8 +124,8 @@ body {
 }
 /* MAIN */
 .main {
-    /* border-radius: 20px 20px 0 0;
-    background-color: var(--Primary); */
+    border-radius: 20px;
+    background-color: var(--Primary);
 }
 /* HERO */
 .hero {
@@ -622,9 +622,9 @@ body {
     color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
-.image-contact {
+/* .image-contact {
 
-}
+} */
 .contact-text {
     color: var(--Dark);
     text-align: center;
