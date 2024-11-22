@@ -29,7 +29,6 @@
 }
 * {
     box-sizing: border-box;
-    /* background-color: rgb(148, 155, 166); */
     color: red;
     margin: 0;
     padding: 0;
@@ -43,7 +42,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 /* HEADER */
