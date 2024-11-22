@@ -44,7 +44,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 /* HEADER */
@@ -83,6 +83,17 @@ body {
     text-transform: uppercase;
 }
 /* MENU */
+.burger {
+    display: none;
+    /* display: flex; */
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--Space-8, 8px);
+}
 .nav {
     display: flex;
     align-items: center;
@@ -441,4 +452,16 @@ body {
 .footer-caption:hover {
     color: var(--Primary);
     transition: all 0.5s ease-in-out;
+}
+/* MEDIA */
+@media screen and (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+    .burger {
+        display: flex;
+    }
+    .header-wrapper {
+        padding: 12px 8px;
+    }
 }
