@@ -619,6 +619,8 @@ body {
 .footer-container {
     display: flex;
     flex-direction: row;
+    align-self: stretch;
+    justify-content: center;
     gap: 12px;
 }
 .contact-wrapper {
@@ -629,11 +631,11 @@ body {
     align-items: center;
     border-radius: 20px;
     background: var(--Content-Background);
-    width: 417px;
+    max-width: 417px;
     gap: 12px;
     text-decoration: none;
     transition: all 0.5s ease-in-out;
-    /* flex: 1 0 0; */
+    flex: 1 0 0;
 }
 .contact-wrapper:hover .contact-text {
     color: var(--Primary);
@@ -731,6 +733,14 @@ body {
     transition: all 0.5s ease-in-out;
 }
 /* MEDIA */
+@media screen and (max-width: 1060px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .contact-wrapper {
+        max-width: 1043px;
+    }
+}
 @media screen and (max-width: 930px) {
     .about {
         padding: 60px 8px;
