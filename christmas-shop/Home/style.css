@@ -518,7 +518,7 @@ body {
     border-radius:  0 0 20px 20px;
     flex-direction: column;
     align-items: center;
-    width: 1440px;
+    max-width: 1440px;
     height: 668px;
     background-image: url(../../christmas-shop/assets/images/bg-forest.png), url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
