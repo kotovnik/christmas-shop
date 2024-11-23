@@ -266,11 +266,13 @@ body {
     line-height: 1.48; /* 23.68px */
 }
 .about-img-wrapper {
-    width: 638px;
+    /* width: 638px; */
+    width: 50%;
     height: 528px;
     border-radius: 20px;
     flex-shrink: 0;
-    background: url(../../christmas-shop/assets/images/santa.png);
+    background-position: center;
+    background-image: url(../../christmas-shop/assets/images/santa.png);
 }
 /* SLIDER */
 .slider {
@@ -729,6 +731,11 @@ body {
     transition: all 0.5s ease-in-out;
 }
 /* MEDIA */
+@media screen and (max-width: 930px) {
+    .about {
+        padding: 60px 8px;
+    }
+}
 @media screen and (max-width: 768px) {
     .nav {
         display: none;
