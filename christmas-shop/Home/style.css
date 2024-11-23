@@ -735,6 +735,12 @@ body {
     .about {
         padding: 60px 8px;
     }
+    .slider {
+        align-items: normal;
+    }
+    .slider-btn-wrapper {
+        margin-right: 0;
+    }
 }
 @media screen and (max-width: 768px) {
     .nav {
