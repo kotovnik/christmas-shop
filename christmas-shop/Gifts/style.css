@@ -152,18 +152,16 @@ body {
     border-radius: 20px;
     background: var(--Primary);
     padding-bottom: 60px;
+    background-image: url(../../christmas-shop/assets/images/bg-garland.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    max-width: 1440px;
 }
 .title-wrapper {
     display: flex;
     flex-direction: column;
     padding: 60px 8px 0;
     align-items: center;
-    border-radius: 20px 20px 0 0;
-    background: var(--Primary);
-    background-image: url(../../christmas-shop/assets/images/bg-garland.png);
-    background-position: center;
-    background-size: cover;
-    width: 1440px;
     height: 200px;
     margin-bottom: 5px;
 }
