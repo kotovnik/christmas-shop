@@ -167,7 +167,7 @@ body {
 }
 .gifts-title {
     display: flex;
-    width: 426px;
+    max-width: 426px;
     color: var(--Static-White);
     text-align: center;
     /* Header 1 */
@@ -471,5 +471,17 @@ body {
     }
     .header-wrapper {
         padding: 12px 8px;
+    }
+}
+@media screen and (max-width: 500px) {
+    .title-wrapper {
+        height: auto;
+        margin-bottom: 0;
+    }
+    .tab {
+        padding: 12px 8px;
+    }
+    .tabs-container {
+        gap: 0;
     }
 }
