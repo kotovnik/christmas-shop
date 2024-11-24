@@ -785,4 +785,7 @@ body {
     .hero {
         height: 572px;
     }
+    .cta {
+        height: auto;
+    }
 }
