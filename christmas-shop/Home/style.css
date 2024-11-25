@@ -729,8 +729,7 @@ body {
 }
 /* @media (hover: hover) { … }
 @media (any-pointer: fine) {Основной механизм ввода включает в себя точное указательное устройство, например, мышь.}
-media (hover:hover){} или
-@media (hover:none){}
+media (hover:hover){} или @media (hover:none){}
 @media (pointer: coarse) { … } все устройства менее 768 px без ховера */
 @media (hover: hover) {
     .logo-box:hover {

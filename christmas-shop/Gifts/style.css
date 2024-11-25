@@ -69,9 +69,6 @@ body {
     border-radius: 4px;
     text-decoration: none;
 }
-.logo-box:hover {
-    cursor: pointer;
-}
 .logo-text {
     color: var(--Dark);
     font-family: "Montserrat", sans-serif;
@@ -108,17 +105,6 @@ body {
     cursor: pointer;
     text-align: center;
     border-radius: 4px;
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover {
-    cursor: pointer;
-    border-radius: 12px;
-    color: var(--Primary);
-    background: var(--Primary-10);
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover .nav-link {
-    color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 .nav-link {
@@ -199,11 +185,6 @@ body {
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
 }
-.tab:hover {
-    background: var(--Static-White-20);
-    transition: all 0.5s ease-in-out;
-    cursor: pointer;
-}
 .non-interactive {
     background: var(--Static-White-20);
     pointer-events: none;
@@ -264,13 +245,6 @@ body {
     align-items: center;
     border-radius: 20px;
     background: var(--Static-White);
-}
-.card:hover {
-    cursor: pointer;
-}
-.card:hover .card-title {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
 }
 .card-img-wrapper {
     display: flex;
@@ -358,17 +332,6 @@ body {
     transition: all 0.5s ease-in-out;
     flex: 1 0 0;
 }
-.contact-wrapper:hover .contact-text {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-.contact-wrapper:hover .contact-caption {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-/* .image-contact {
-
-} */
 .contact-text {
     color: var(--Dark);
     text-align: center;
@@ -415,17 +378,8 @@ body {
     width: 40px;
     transition: all 0.5s ease-in-out;
 }
-.socials:hover {
-    cursor: pointer;
-    transition: all 0.5s ease-in-out;
-}
 .socials path {
     stroke: #181C29;
-    transition: all 0.5s ease-in-out;
-}
-.socials:hover path {
-    stroke: var(--Primary);
-    cursor: pointer;
     transition: all 0.5s ease-in-out;
 }
 .footer-text {
@@ -447,10 +401,6 @@ body {
     line-height: 1.0; /* 24px */
     letter-spacing: 1.2px;
     text-decoration: none;
-    transition: all 0.5s ease-in-out;
-}
-.footer-caption:hover {
-    color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 /* MEDIA */
@@ -483,5 +433,55 @@ body {
     }
     .tabs-container {
         gap: 0;
+    }
+}
+/* HOVER */
+@media (hover: hover) {
+    .logo-box:hover {
+        cursor: pointer;
+    }
+    .nav-item:hover {
+        cursor: pointer;
+        border-radius: 12px;
+        color: var(--Primary);
+        background: var(--Primary-10);
+        transition: all 0.5s ease-in-out;
+    }
+    .nav-item:hover .nav-link {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .tab:hover {
+        background: var(--Static-White-20);
+        transition: all 0.5s ease-in-out;
+        cursor: pointer;
+    }
+    .card:hover {
+        cursor: pointer;
+    }
+    .card:hover .card-title {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-text {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-caption {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover {
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover path {
+        stroke: var(--Primary);
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .footer-caption:hover {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
     }
 }
