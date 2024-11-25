@@ -476,7 +476,7 @@ body {
 .cta {
     display: flex;
     padding: 60px 8px;
-    margin-bottom: -1px;
+    margin: -1px 0;
     border-radius:  0 0 20px 20px;
     flex-direction: column;
     align-items: center;
