@@ -720,14 +720,6 @@ body {
         width: 100%;
     }
 }
-@media screen and (max-width: 400px) {
-    .hero {
-        height: auto;
-    }
-    .cta {
-        height: auto;
-    }
-}
 /* @media (hover: hover) { … }
 @media (any-pointer: fine) {Основной механизм ввода включает в себя точное указательное устройство, например, мышь.}
 media (hover:hover){} или @media (hover:none){}
