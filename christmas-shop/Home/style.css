@@ -29,7 +29,6 @@
 }
 * {
     box-sizing: border-box;
-    /* background-color: rgb(148, 155, 166); */
     color: red;
     margin: 0;
     padding: 0;
@@ -43,7 +42,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    width: 1440px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 /* HEADER */
@@ -68,9 +67,6 @@ body {
     border-radius: 4px;
     text-decoration: none;
 }
-.logo-box:hover {
-    cursor: pointer;
-}
 .logo-text {
     color: var(--Dark);
     font-family: "Montserrat", sans-serif;
@@ -82,6 +78,17 @@ body {
     text-transform: uppercase;
 }
 /* MENU */
+.burger {
+    display: none;
+    /* display: flex; */
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--Space-8, 8px);
+}
 .nav {
     display: flex;
     align-items: center;
@@ -96,17 +103,6 @@ body {
     cursor: pointer;
     text-align: center;
     border-radius: 4px;
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover {
-    cursor: pointer;
-    border-radius: 12px;
-    color: var(--Primary);
-    background: var(--Primary-10);
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover .nav-link {
-    color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 .nav-link {
@@ -134,7 +130,7 @@ body {
     border-radius: 20px 20px 0 0;
     flex-direction: column;
     align-items: center;
-    width: 1440px;
+    max-width: 1440px;
     height: 524px;
     background-image: url(../../christmas-shop/assets/images/bg-ball.png), url(../../christmas-shop/assets/images/bg-ball.png);
     background-position: center, center;
@@ -191,12 +187,6 @@ body {
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
 }
-.hero-btn:hover {
-    cursor: pointer;
-    color: var(--Dark);
-    background: var(--Static-White);
-    transition: all 0.5s ease-in-out;
-}
 /* ABOUT */
 .about {
     display: flex;
@@ -214,14 +204,13 @@ body {
     display: flex;
     justify-content: space-between;
     flex-direction: row;
-    width: 1276px;
     border-radius: 20px;
     background: var(--Static-White);
 }
 .about-article {
     display: flex;
-    max-width: 426px;
     margin: 0 60px;
+    padding-right: 92px;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
@@ -256,11 +245,13 @@ body {
     line-height: 1.48; /* 23.68px */
 }
 .about-img-wrapper {
-    width: 638px;
+    /* width: 638px; */
+    width: 50%;
     height: 528px;
     border-radius: 20px;
     flex-shrink: 0;
-    background: url(../../christmas-shop/assets/images/santa.png);
+    background-position: center;
+    background-image: url(../../christmas-shop/assets/images/santa.png);
 }
 /* SLIDER */
 .slider {
@@ -364,17 +355,6 @@ body {
     background-color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
-.right:hover {
-    cursor: pointer;
-    border: 1px solid var(--Static-White);
-    background: var(--Static-White);
-    transition: all 0.5s ease-in-out;
-}
-.right:hover svg path {
-    cursor: pointer;
-    stroke: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
 .right {
     border: 1px solid var(--Static-White);
 }
@@ -436,13 +416,6 @@ body {
     align-items: center;
     border-radius: 20px;
     background: var(--Static-White);
-}
-.card:hover {
-    cursor: pointer;
-}
-.card:hover .card-title {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
 }
 .card-img-wrapper {
     display: flex;
@@ -506,7 +479,7 @@ body {
     border-radius:  0 0 20px 20px;
     flex-direction: column;
     align-items: center;
-    width: 1440px;
+    max-width: 1440px;
     height: 668px;
     background-image: url(../../christmas-shop/assets/images/bg-forest.png), url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
@@ -607,6 +580,8 @@ body {
 .footer-container {
     display: flex;
     flex-direction: row;
+    align-self: stretch;
+    justify-content: center;
     gap: 12px;
 }
 .contact-wrapper {
@@ -617,23 +592,12 @@ body {
     align-items: center;
     border-radius: 20px;
     background: var(--Content-Background);
-    width: 417px;
+    max-width: 417px;
     gap: 12px;
     text-decoration: none;
     transition: all 0.5s ease-in-out;
-    /* flex: 1 0 0; */
+    flex: 1 0 0;
 }
-.contact-wrapper:hover .contact-text {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-.contact-wrapper:hover .contact-caption {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-/* .image-contact {
-
-} */
 .contact-text {
     color: var(--Dark);
     text-align: center;
@@ -680,17 +644,8 @@ body {
     width: 40px;
     transition: all 0.5s ease-in-out;
 }
-.socials:hover {
-    cursor: pointer;
-    transition: all 0.5s ease-in-out;
-}
 .socials path {
     stroke: #181C29;
-    transition: all 0.5s ease-in-out;
-}
-.socials:hover path {
-    stroke: var(--Primary);
-    cursor: pointer;
     transition: all 0.5s ease-in-out;
 }
 .footer-text {
@@ -714,7 +669,126 @@ body {
     text-decoration: none;
     transition: all 0.5s ease-in-out;
 }
-.footer-caption:hover {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
+/* MEDIA */
+@media screen and (max-width: 1400px) {
+    .about-article {
+        padding-right: 0;
+    }
+}
+@media screen and (max-width: 1060px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .contact-wrapper {
+        max-width: 1043px;
+    }
+}
+@media screen and (max-width: 930px) {
+    .about {
+        padding: 60px 8px;
+    }
+    .slider {
+        align-items: normal;
+    }
+    .slider-btn-wrapper {
+        margin-right: 0;
+    }
+}
+@media screen and (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+    .burger {
+        display: flex;
+    }
+    .header-wrapper {
+        padding: 12px 8px;
+    }
+}
+@media screen and (max-width: 670px) {
+    .about-article {
+        margin: 0 20px;
+        padding: 60px 0;
+    }
+}
+@media screen and (max-width: 550px) {
+    .about-container {
+        flex-direction: column;
+    }
+    .about-img-wrapper {
+        width: 100%;
+    }
+}
+@media screen and (max-width: 400px) {
+    .hero {
+        height: 572px;
+    }
+    .cta {
+        height: auto;
+    }
+}
+/* @media (hover: hover) { … }
+@media (any-pointer: fine) {Основной механизм ввода включает в себя точное указательное устройство, например, мышь.}
+media (hover:hover){} или @media (hover:none){}
+@media (pointer: coarse) { … } все устройства менее 768 px без ховера */
+@media (hover: hover) {
+    .logo-box:hover {
+        cursor: pointer;
+    }
+    .nav-item:hover {
+        cursor: pointer;
+        border-radius: 12px;
+        color: var(--Primary);
+        background: var(--Primary-10);
+        transition: all 0.5s ease-in-out;
+    }
+    .nav-item:hover .nav-link {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .hero-btn:hover {
+        cursor: pointer;
+        color: var(--Dark);
+        background: var(--Static-White);
+        transition: all 0.5s ease-in-out;
+    }
+    .right:hover {
+        cursor: pointer;
+        border: 1px solid var(--Static-White);
+        background: var(--Static-White);
+        transition: all 0.5s ease-in-out;
+    }
+    .right:hover svg path {
+        cursor: pointer;
+        stroke: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .card:hover {
+        cursor: pointer;
+    }
+    .card:hover .card-title {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-text {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-caption {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover {
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover path {
+        stroke: var(--Primary);
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .footer-caption:hover {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
 }
