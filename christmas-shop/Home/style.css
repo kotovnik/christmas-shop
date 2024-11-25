@@ -67,9 +67,6 @@ body {
     border-radius: 4px;
     text-decoration: none;
 }
-.logo-box:hover {
-    cursor: pointer;
-}
 .logo-text {
     color: var(--Dark);
     font-family: "Montserrat", sans-serif;
@@ -106,17 +103,6 @@ body {
     cursor: pointer;
     text-align: center;
     border-radius: 4px;
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover {
-    cursor: pointer;
-    border-radius: 12px;
-    color: var(--Primary);
-    background: var(--Primary-10);
-    transition: all 0.5s ease-in-out;
-}
-.nav-item:hover .nav-link {
-    color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 .nav-link {
@@ -199,12 +185,6 @@ body {
     line-height: 1.3; /* 15.6px */
     letter-spacing: 0.6px;
     text-transform: uppercase;
-    transition: all 0.5s ease-in-out;
-}
-.hero-btn:hover {
-    cursor: pointer;
-    color: var(--Dark);
-    background: var(--Static-White);
     transition: all 0.5s ease-in-out;
 }
 /* ABOUT */
@@ -375,17 +355,6 @@ body {
     background-color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
-.right:hover {
-    cursor: pointer;
-    border: 1px solid var(--Static-White);
-    background: var(--Static-White);
-    transition: all 0.5s ease-in-out;
-}
-.right:hover svg path {
-    cursor: pointer;
-    stroke: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
 .right {
     border: 1px solid var(--Static-White);
 }
@@ -447,13 +416,6 @@ body {
     align-items: center;
     border-radius: 20px;
     background: var(--Static-White);
-}
-.card:hover {
-    cursor: pointer;
-}
-.card:hover .card-title {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
 }
 .card-img-wrapper {
     display: flex;
@@ -636,17 +598,6 @@ body {
     transition: all 0.5s ease-in-out;
     flex: 1 0 0;
 }
-.contact-wrapper:hover .contact-text {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-.contact-wrapper:hover .contact-caption {
-    color: var(--Primary);
-    transition: all 0.5s ease-in-out;
-}
-/* .image-contact {
-
-} */
 .contact-text {
     color: var(--Dark);
     text-align: center;
@@ -693,17 +644,8 @@ body {
     width: 40px;
     transition: all 0.5s ease-in-out;
 }
-.socials:hover {
-    cursor: pointer;
-    transition: all 0.5s ease-in-out;
-}
 .socials path {
     stroke: #181C29;
-    transition: all 0.5s ease-in-out;
-}
-.socials:hover path {
-    stroke: var(--Primary);
-    cursor: pointer;
     transition: all 0.5s ease-in-out;
 }
 .footer-text {
@@ -725,10 +667,6 @@ body {
     line-height: 1.0; /* 24px */
     letter-spacing: 1.2px;
     text-decoration: none;
-    transition: all 0.5s ease-in-out;
-}
-.footer-caption:hover {
-    color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 /* MEDIA */
@@ -787,5 +725,71 @@ body {
     }
     .cta {
         height: auto;
+    }
+}
+/* @media (hover: hover) { … }
+@media (any-pointer: fine) {Основной механизм ввода включает в себя точное указательное устройство, например, мышь.}
+media (hover:hover){} или
+@media (hover:none){}
+@media (pointer: coarse) { … } все устройства менее 768 px без ховера */
+@media (hover: hover) {
+    .logo-box:hover {
+        cursor: pointer;
+    }
+    .nav-item:hover {
+        cursor: pointer;
+        border-radius: 12px;
+        color: var(--Primary);
+        background: var(--Primary-10);
+        transition: all 0.5s ease-in-out;
+    }
+    .nav-item:hover .nav-link {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .hero-btn:hover {
+        cursor: pointer;
+        color: var(--Dark);
+        background: var(--Static-White);
+        transition: all 0.5s ease-in-out;
+    }
+    .right:hover {
+        cursor: pointer;
+        border: 1px solid var(--Static-White);
+        background: var(--Static-White);
+        transition: all 0.5s ease-in-out;
+    }
+    .right:hover svg path {
+        cursor: pointer;
+        stroke: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .card:hover {
+        cursor: pointer;
+    }
+    .card:hover .card-title {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-text {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .contact-wrapper:hover .contact-caption {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover {
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .socials:hover path {
+        stroke: var(--Primary);
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+    }
+    .footer-caption:hover {
+        color: var(--Primary);
+        transition: all 0.5s ease-in-out;
     }
 }
