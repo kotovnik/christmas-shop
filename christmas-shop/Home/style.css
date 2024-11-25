@@ -132,7 +132,7 @@ body {
     align-items: center;
     max-width: 1440px;
     height: 524px;
-    background-image: url(../../christmas-shop/assets/images/bg-ball.png), url(../../christmas-shop/assets/images/bg-ball.png);
+    background-image: url(../../christmas-shop/assets/images/bg-ball.png), url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
     background-size: cover, cover;
     background-color: var(--Primary);
