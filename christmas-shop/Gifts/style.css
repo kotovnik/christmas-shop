@@ -89,7 +89,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: var(--Space-8, 8px);
+    gap: 8px;
 }
 .nav {
     display: flex;
@@ -229,7 +229,7 @@ body {
 }
 .best-gifts-container-cards {
     display: flex;
-    padding: var(--Space-0, 0px);
+    padding: 0;
     justify-content: center;
     align-items: flex-start;
     align-content: flex-start;

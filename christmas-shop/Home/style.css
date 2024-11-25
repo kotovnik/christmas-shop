@@ -87,7 +87,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: var(--Space-8, 8px);
+    gap: 8px;
 }
 .nav {
     display: flex;
@@ -131,7 +131,7 @@ body {
     flex-direction: column;
     align-items: center;
     max-width: 1440px;
-    height: 524px;
+    height: auto;
     background-image: url(../../christmas-shop/assets/images/bg-ball.png), url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
     background-size: cover, cover;
@@ -400,7 +400,7 @@ body {
 }
 .best-gifts-container-cards {
     display: flex;
-    padding: var(--Space-0, 0px);
+    padding: 0;
     justify-content: center;
     align-items: flex-start;
     align-content: flex-start;
@@ -476,11 +476,12 @@ body {
 .cta {
     display: flex;
     padding: 60px 8px;
+    margin-bottom: -1px;
     border-radius:  0 0 20px 20px;
     flex-direction: column;
     align-items: center;
     max-width: 1440px;
-    height: 668px;
+    height: auto;
     background-image: url(../../christmas-shop/assets/images/bg-forest.png), url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center, center;
     background-size: cover, cover;
@@ -721,7 +722,7 @@ body {
 }
 @media screen and (max-width: 400px) {
     .hero {
-        height: 572px;
+        height: auto;
     }
     .cta {
         height: auto;
