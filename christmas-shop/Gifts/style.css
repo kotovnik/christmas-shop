@@ -91,6 +91,12 @@ body {
     align-items: center;
     gap: 8px;
 }
+.burger-item {
+    width: 20px;
+    height: 1px;
+    border-radius: 1px;
+    background-color: var(--Dark);
+}
 .nav {
     display: flex;
     align-items: center;
