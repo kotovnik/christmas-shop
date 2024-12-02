@@ -88,6 +88,8 @@ const modalCard = () => {
 cards.forEach(function (card) {
     card.addEventListener('click', modalCard)
 });
+// CARDS
+const cardContainer = document.querySelector(".best-gifts-container-cards");
 // работа с json
 
 async function getData() {
@@ -95,22 +97,58 @@ async function getData() {
     try {
         const url = "../json/gifts.json";
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
-        const data = await respon.json(); // получить данные из body
+        const arrayOfCards = await respon.json(); // получить данные из body
+        cardContainer.innerHTML = '';
+        for (let i = 0; i < 4; i += 1) {
+            const item = arrayOfCards[getRandomInt(36)];
+            const card = document.createElement('div');
+            card.classList.add("card");
 
-        // const arrayOfTenImg = data.results;
-        // imgWrap.innerHTML = '';
-        // arrayOfTenImg.map((item) => {
-        //     const img = document.createElement("img");
-        //     img.classList.add("img-apii");
-        //     // img.src = item.links.download;
-        //     img.src = item.urls.small;
+            const imgWrap = document.createElement('div');
+            imgWrap.classList.add('card-img-wrapper');
 
-        //     imgWrap.appendChild(img);
-        // })
+            const cardImg = document.createElement('img');
+            cardImg.classList.add('card-img');
+            if (item.category === "For Work") {
+                cardImg.src = "../assets/images/gift-for-work.png";
+            } else  if (item.category === "For Health") {
+                cardImg.src = "../assets/images/gift-for-health.png";
+            } else  if (item.category === "For Harmony") {
+                cardImg.src = "../assets/images/gift-for-harmony.png";
+            }
+            imgWrap.appendChild(cardImg);
+            card.appendChild(imgWrap);
 
-        console.log('getData: data:', data);
+            const cardContent = document.createElement('div');
+            cardContent.classList.add("card-content");
 
-        return arrayOfTenImg;
+            const cardText = document.createElement('p');
+            cardText.classList.add('card-text');
+            if (item.category === "For Work") {
+                cardText.classList.add('for-work');
+            } else  if (item.category === "For Health") {
+                cardText.classList.add('for-health');
+            } else  if (item.category === "For Harmony") {
+                cardText.classList.add('for-harmony');
+            }
+            cardText.innerText = item.category;
+            cardContent.appendChild(cardText);
+
+            const cardTitle = document.createElement('h3');
+            cardTitle.classList.add('card-title');
+            cardTitle.innerText = item.name;
+            cardContent.appendChild(cardTitle);
+            card.appendChild(cardContent);
+
+            cardContainer.appendChild(card);
+            console.log('cardText', item.category);
+            console.log('card-title', item.name);
+        }
+
+        console.log('getData: data:', arrayOfCards);
+        console.log('name', arrayOfCards);
+
+        return arrayOfCards;
     } catch (error) { // шаблон для отлова ошибок
         console.log(error);
     }
@@ -120,6 +158,9 @@ window.onload = function () {
     getData();
 };
 
+function getRandomInt(max) {
+    return Math.floor(Math.random() * max);
+}
 
 
 
