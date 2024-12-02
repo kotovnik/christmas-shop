@@ -1,3 +1,4 @@
+// BURGER = 22 points
 const burgerClick = document.querySelector('.burger');
 const navMenu = document.querySelector('.nav');
 const navMenuLink = navMenu.querySelectorAll('.nav-item');
@@ -23,7 +24,7 @@ document.addEventListener("click", function (link) {
         document.body.classList.remove('hidden');
     };
 });
-// SLIDER - SLIDER - SLIDER
+// SLIDER - SLIDER - SLIDER = 18 points
 const sliderBtnLeft = document.querySelector('.left');
 const sliderBtnRight = document.querySelector('.right');
 const slider = document.querySelector('.slider-wrapper');
@@ -77,6 +78,21 @@ slider.addEventListener('animationend', (animation) => {
 });
 sliderBtnLeft.addEventListener('click', moveL);
 sliderBtnRight.addEventListener('click', moveR);
+
+// MODAL MODAL MODAL MODAL 18 points
+const cards = document.querySelectorAll('.card');
+const modalCard = () => {
+    console.log('card кликается');
+}
+cards.forEach(function (card) {
+    card.addEventListener('click', modalCard)
+});
+
+
+
+
+
+
 // function animationSliderLeft() {
 //     console.log('Анимация ВЛЕВО должна начаться');
 //     slider.style.transform = 'translate(-'+step+'px)';
