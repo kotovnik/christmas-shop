@@ -248,12 +248,13 @@ body {
 /* SLIDER */
 .slider {
     display: flex;
-    overflow: hidden;
-    padding: 60px 8px;
+    /* overflow: hidden; */
+    /* padding: 60px 8px; */
+    padding: 60px 82px;
     gap: 20px;
-    justify-content: center;
+    /* justify-content: center; */
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
     background-image: url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center;
     background-size: cover;
@@ -289,14 +290,23 @@ body {
 }
 .slider-wrapper {
     display: flex;
+    /* position: relative; */
+    overflow: hidden;
     padding: 0;
-    width: 1276px;
-    object-fit: cover;
+    /* width: 1276px; */
+    /* object-fit: cover; */
     align-items: center;
     gap: 20px;
 }
+/* .fix-right {
+    left: -709px;
+}
+.fix-left {
+    transform: translateX(0%);
+} */
 .slider-text {
-    color: var(--Static-White);
+    /* color: var(--Static-White); */
+    color: var(--Dark);
     text-align: center;
     font-family: "Montserrat", sans-serif;
     font-size: 80px;
@@ -330,7 +340,7 @@ body {
 .slider-btn-wrapper {
     display: flex;
     align-self: end;
-    margin-right: 74px;
+    /* margin-right: 74px; */
     align-items: center;
     gap: 20px;
 }
@@ -345,7 +355,7 @@ body {
     background-color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
-.right {
+.disabled-btn {
     border: 1px solid var(--Static-White);
 }
 /* BEST GIFTS */
@@ -674,6 +684,7 @@ body {
     }
     .slider {
         align-items: normal;
+        padding: 60px 8px;
     }
     .slider-btn-wrapper {
         margin-right: 0;
@@ -786,7 +797,7 @@ media (hover:hover){} или @media (hover:none){}
         background: var(--Static-White);
         transition: all 0.5s ease-in-out;
     }
-    .right:hover {
+    .right:hover, .left:hover {
         cursor: pointer;
         border: 1px solid var(--Static-White);
         background: var(--Static-White);
@@ -825,4 +836,20 @@ media (hover:hover){} или @media (hover:none){}
         color: var(--Primary);
         transition: all 0.5s ease-in-out;
     }
+}
+@keyframes move-right {
+    from {transform: translateX(0%);}
+    to {transform: translateX(100%);}
+}
+.transition-right {
+    animation-name: move-right;
+    animation-duration: 1s;
+}
+@keyframes move-left {
+    from {transform: translateX(100%);}
+    to {transform: translateX(0%);}
+}
+.transition-left {
+    animation-name: move-left;
+    animation-duration: 1s;
 }
