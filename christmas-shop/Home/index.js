@@ -1,3 +1,4 @@
+"use strict";
 // BURGER = 22 points
 const burgerClick = document.querySelector('.burger');
 const navMenu = document.querySelector('.nav');
@@ -87,6 +88,37 @@ const modalCard = () => {
 cards.forEach(function (card) {
     card.addEventListener('click', modalCard)
 });
+// работа с json
+
+async function getData() {
+    console.log("getData started");
+    try {
+        const url = "../json/gifts.json";
+        const respon = await fetch(url); // async -await - синтаксический сахар фуи
+        const data = await respon.json(); // получить данные из body
+
+        // const arrayOfTenImg = data.results;
+        // imgWrap.innerHTML = '';
+        // arrayOfTenImg.map((item) => {
+        //     const img = document.createElement("img");
+        //     img.classList.add("img-apii");
+        //     // img.src = item.links.download;
+        //     img.src = item.urls.small;
+
+        //     imgWrap.appendChild(img);
+        // })
+
+        console.log('getData: data:', data);
+
+        return arrayOfTenImg;
+    } catch (error) { // шаблон для отлова ошибок
+        console.log(error);
+    }
+}
+
+window.onload = function () {
+    getData();
+};
 
 
 

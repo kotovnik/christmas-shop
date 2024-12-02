@@ -23,3 +23,60 @@ document.addEventListener("click", function (link) {
         document.body.classList.remove('hidden');
     };
 });
+
+// CARDS
+const cardContainer = document.querySelector(".best-gifts-container-cards");
+// работа с json
+
+async function getData() {
+    console.log("getData started");
+    try {
+        const url = "../json/gifts.json";
+        const respon = await fetch(url); // async -await - синтаксический сахар фуи
+        const data = await respon.json(); // получить данные из body
+        const arrayOfCards = data;
+        cardContainer.innerHTML = '';
+        arrayOfCards.map((item) => {
+            const card = document.createElement('div');
+            card.classList.add("card");
+
+            const imgWrap = document.createElement('div');
+            imgWrap.classList.add('card-img-wrapper');
+
+            const cardImg = document.createElement('img');
+            cardImg.classList.add('card-img');
+            cardImg.src = "../assets/images/gift-for-work.png";
+            imgWrap.appendChild(cardImg);
+            card.appendChild(imgWrap);
+
+            const cardContent = document.createElement('div');
+            cardContent.classList.add("card-content");
+
+            const cardText = document.createElement('p');
+            cardText.classList.add('card-text');
+            cardText.innerText = item.category;
+            cardContent.appendChild(cardText);
+
+            const cardTitle = document.createElement('h3');
+            cardTitle.classList.add('card-title');
+            cardTitle.innerText = item.name;
+            cardContent.appendChild(cardTitle);
+            card.appendChild(cardContent);
+
+            cardContainer.appendChild(card);
+            console.log('cardText', item.category);
+            console.log('card-title', item.name);
+        })
+
+        console.log('getData: data:', arrayOfCards);
+        console.log('name', arrayOfCards);
+
+        return arrayOfCards;
+    } catch (error) { // шаблон для отлова ошибок
+        console.log(error);
+    }
+}
+
+window.onload = function () {
+    getData();
+};
