@@ -45,7 +45,13 @@ async function getData() {
 
             const cardImg = document.createElement('img');
             cardImg.classList.add('card-img');
-            cardImg.src = "../assets/images/gift-for-work.png";
+            if (item.category === "For Work") {
+                cardImg.src = "../assets/images/gift-for-work.png";
+            } else  if (item.category === "For Health") {
+                cardImg.src = "../assets/images/gift-for-health.png";
+            } else  if (item.category === "For Harmony") {
+                cardImg.src = "../assets/images/gift-for-harmony.png";
+            }
             imgWrap.appendChild(cardImg);
             card.appendChild(imgWrap);
 
@@ -54,6 +60,13 @@ async function getData() {
 
             const cardText = document.createElement('p');
             cardText.classList.add('card-text');
+            if (item.category === "For Work") {
+                cardText.classList.add('for-work');
+            } else  if (item.category === "For Health") {
+                cardText.classList.add('for-health');
+            } else  if (item.category === "For Harmony") {
+                cardText.classList.add('for-harmony');
+            }
             cardText.innerText = item.category;
             cardContent.appendChild(cardText);
 
