@@ -27,7 +27,6 @@ document.addEventListener("click", function (link) {
 // CARDS
 const cardContainer = document.querySelector(".best-gifts-container-cards");
 // работа с json
-
 async function getData() {
     console.log("getData started");
     try {
@@ -119,3 +118,31 @@ shadowAll.addEventListener('click', function() {
     document.body.classList.remove('body-hidden');
     modalWindow.classList.remove('show');
 });
+// BUTTON BACK TO TOP
+window.addEventListener('resize', resize);
+const backToTop = document.querySelector('.back-to-top');
+console.log(backToTop);
+let width;
+function resize() {
+    // slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
+    // console.log('resize');
+    width = document.body.clientWidth;
+    console.log(width);
+    if (width <= 768) {
+        backToTop.classList.add('show-backToTop');
+    }
+    if (width > 768) {
+        backToTop.classList.remove('show-backToTop');
+    }
+    backToTop.addEventListener('click', function() {
+        backToTop.classList.remove('show-backToTop');
+    });
+
+    // console.log(`Width при resize = ${width}`);
+    // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
+    //steps = (document.querySelector('').clientWidth <= 768)
+    // console.log(steps());
+    //step = Math.round((slider.scrollWidth - slider.clientWidth) / steps());
+    // console.log(`STEP${step}`);
+}
+resize();
