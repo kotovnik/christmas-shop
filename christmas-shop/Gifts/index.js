@@ -121,6 +121,7 @@ shadowAll.addEventListener('click', function() {
 // BUTTON BACK TO TOP
 window.addEventListener('resize', resize);
 const backToTop = document.querySelector('.back-to-top');
+const header = document.querySelector('.header-wrapper');
 
 let width;
 let height;
@@ -129,9 +130,9 @@ function resize() {
     // console.log('resize');
     width = document.body.clientWidth;
     height = document.body.scrollHeight;
-    console.log(width);
-    console.log("!!!!");
-    console.log(height);
+    // console.log(width);
+    // console.log(header.scrollTop)
+    // console.log(height);
     if (width <= 768 && (window.top.length >= 300 || window.scrollY >= 300)) {
         backToTop.style.display = 'flex';
     }
@@ -154,3 +155,4 @@ function resize() {
     // }
 }
 resize();
+
