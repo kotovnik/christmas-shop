@@ -36,21 +36,21 @@ let steps;
 let step;
 function resize() {
     slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
-    console.log('resize');
+    // console.log('resize');
     width = slider.clientWidth;
-    console.log(`Width при resize = ${width}`);
-    console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
+    // console.log(`Width при resize = ${width}`);
+    // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
     steps = (document.querySelector('.slider').clientWidth <= 768) ?
     () => 6 :
     () => 3;
-    console.log(steps());
+    // console.log(steps());
     step = Math.round((slider.scrollWidth - slider.clientWidth) / steps());
-    console.log(`STEP${step}`);
+    // console.log(`STEP${step}`);
 }
 resize();
-console.log(slider.clientWidth); // 1276 при максимальном
-console.log(slider.scrollWidth); // 1989 - длина слайдера
-console.log(`slider.scrollLeft ${slider.scrollLeft}`); // scrollLeft-ширина прокрутки
+// console.log(slider.clientWidth); // 1276 при максимальном
+// console.log(slider.scrollWidth); // 1989 - длина слайдера
+// console.log(`slider.scrollLeft ${slider.scrollLeft}`); // scrollLeft-ширина прокрутки
 
 sliderBtnLeft.addEventListener('click', moveL);
 sliderBtnRight.addEventListener('click', moveR);
@@ -69,7 +69,7 @@ function moveL() {
     slider.classList.add('transition-right');
 }
 slider.addEventListener('animationend', (animation) => {
-    console.log("заходит"); // появляется
+    // console.log("заходит"); // появляется
     if (animation.animationName === 'move-left') {
         slider.classList.remove('transition-left');
     }
@@ -80,20 +80,12 @@ slider.addEventListener('animationend', (animation) => {
 sliderBtnLeft.addEventListener('click', moveL);
 sliderBtnRight.addEventListener('click', moveR);
 
-// MODAL MODAL MODAL MODAL 18 points
-const cards = document.querySelectorAll('.card');
-const modalCard = () => {
-    console.log('card кликается');
-}
-cards.forEach(function (card) {
-    card.addEventListener('click', modalCard)
-});
 // CARDS
 const cardContainer = document.querySelector(".best-gifts-container-cards");
 // работа с json
 
 async function getData() {
-    console.log("getData started");
+    // console.log("getData started");
     try {
         const url = "../json/gifts.json";
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
@@ -141,12 +133,12 @@ async function getData() {
             card.appendChild(cardContent);
 
             cardContainer.appendChild(card);
-            console.log('cardText', item.category);
-            console.log('card-title', item.name);
+            // console.log('cardText', item.category);
+            // console.log('card-title', item.name);
         }
 
-        console.log('getData: data:', arrayOfCards);
-        console.log('name', arrayOfCards);
+        // console.log('getData: data:', arrayOfCards);
+        // console.log('name', arrayOfCards);
 
         return arrayOfCards;
     } catch (error) { // шаблон для отлова ошибок
@@ -161,6 +153,32 @@ window.onload = function () {
 function getRandomInt(max) {
     return Math.floor(Math.random() * max);
 }
+// MODAL MODAL MODAL MODAL 18 points
+const shadowAll = document.querySelector('.all');
+const cards = document.querySelectorAll('.best-gifts-container-cards');
+const modalWindow = document.querySelector('.modal-window');
+const chestBox = document.querySelector('.chest-box');
+console.log(cards);
+
+// const modalCard = () => {
+//     console.log('card кликается');
+//     shadowAll.classList.toggle('shadow');
+//     document.body.classList.toggle('hidden');
+// }
+cards.forEach(function (card) {
+    console.log('CARD', card);
+    card.addEventListener("click", function () {
+        console.log('клаик срабатывает');
+        shadowAll.classList.add('shadow');
+        document.body.classList.add('hidden');
+        modalWindow.classList.add('show');
+    });
+});
+chestBox.addEventListener('click', function() {
+    shadowAll.classList.remove('shadow');
+    document.body.classList.remove('hidden');
+    modalWindow.classList.remove('show');
+});
 
 
 
