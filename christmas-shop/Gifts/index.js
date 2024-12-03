@@ -93,3 +93,29 @@ async function getData() {
 window.onload = function () {
     getData();
 };
+// MODAL MODAL MODAL MODAL 18 points
+const shadowAll = document.querySelector('.all');
+const cards = document.querySelectorAll('.best-gifts-container-cards');
+const modalWindow = document.querySelector('.modal-window');
+const chestBox = document.querySelector('.chest-box');
+console.log(cards);
+
+cards.forEach(function (card) {
+    console.log('CARD', card);
+    card.addEventListener("click", function () {
+        // console.log('клаик срабатывает');
+        shadowAll.classList.add('shadow');
+        document.body.classList.add('body-hidden');
+        modalWindow.classList.add('show');
+    });
+});
+chestBox.addEventListener('click', function() {
+    shadowAll.classList.remove('shadow');
+    document.body.classList.remove('body-hidden');
+    modalWindow.classList.remove('show');
+});
+shadowAll.addEventListener('click', function() {
+    shadowAll.classList.remove('shadow');
+    document.body.classList.remove('body-hidden');
+    modalWindow.classList.remove('show');
+});
