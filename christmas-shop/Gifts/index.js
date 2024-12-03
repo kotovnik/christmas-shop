@@ -156,3 +156,16 @@ function resize() {
 }
 resize();
 
+// TABS TABS TABS TABS
+const tabs = document.querySelectorAll('.tab');
+const tabAll = document.querySelector('.tab-all');
+const tabForWork = document.querySelector('.tab-for-work');
+const tabForHeakth = document.querySelector('.tab-for-health');
+const tabForHarmony = document.querySelector('.tab-for-harmony');
+function pushedBtn(pushed) {
+    tabs.forEach(tabButton => tabButton.classList.remove('non-interactive'));
+    pushed.target.classList.add('non-interactive');
+}
+tabs.forEach(tabBtn => {
+    tabBtn.addEventListener('click', pushedBtn);
+})

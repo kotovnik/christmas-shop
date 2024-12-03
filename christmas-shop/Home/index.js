@@ -205,35 +205,3 @@ const timerForEverySeconds = setInterval(function() {
     const second = document.querySelector('.seconds');
     second.innerHTML = seconds;
 }, 1000);
-
-
-
-
-
-
-
-
-
-// function animationSliderLeft() {
-//     console.log('Анимация ВЛЕВО должна начаться');
-//     slider.style.transform = 'translate(-'+step+'px)';
-// }
-// function animationSliderRight() {
-//     console.log('анимация ВПРАВО должна начаться');
-//     slider.style.transform = 'translate(+'+step+'px)';
-// }
-
-// const moveLeft = () => {
-//     slider.classList.add('transition-left');
-//     slider.classList.remove('transition-right');
-//     // sliderBtnLeft.removeEventListener('click', moveLeft);
-//     // sliderBtnRight.removeEventListener('click', moveRight);
-// };
-// const moveRight = () => {
-//     slider.classList.add('transition-right');
-//     slider.classList.remove('transition-left');
-//     // sliderBtnRight.removeEventListener('click', moveRight);
-//     // sliderBtnLeft.removeEventListener('click', moveLeft);
-// };
-// sliderBtnLeft.addEventListener('click', moveLeft);
-// sliderBtnRight.addEventListener('click', moveRight);
