@@ -185,17 +185,17 @@ let newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
 const timerForEverySeconds = setInterval(function() {
     let thisMoment = new Date();
     let timeDifference = newYear - thisMoment;
-    console.log(newYear);
-    console.log(thisMoment);
-    console.log(timeDifference); // 2471710294
+    // console.log(newYear);
+    // console.log(thisMoment);
+    // console.log(timeDifference); // 2471710294
     let days = Math.floor(timeDifference / 86400000);
-    console.log(days); // 28days
+    // console.log(days); // 28days
     let hours = Math.floor((timeDifference % 86400000) / 3600000);
-    console.log(hours); // 14hours
+    // console.log(hours); // 14hours
     let minutes = Math.floor((timeDifference % 3600000) / 60000);
-    console.log(minutes); // 26minutes
+    // console.log(minutes); // 26minutes
     let seconds = Math.floor((timeDifference % 60000) / 1000);
-    console.log(seconds); // 40seconds
+    // console.log(seconds); // 40seconds
     const day = document.querySelector('.days');
     day.innerHTML = days;
     const hour = document.querySelector('.hours');
