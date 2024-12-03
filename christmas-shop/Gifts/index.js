@@ -121,28 +121,36 @@ shadowAll.addEventListener('click', function() {
 // BUTTON BACK TO TOP
 window.addEventListener('resize', resize);
 const backToTop = document.querySelector('.back-to-top');
-console.log(backToTop);
+
 let width;
+let height;
 function resize() {
     // slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
     // console.log('resize');
     width = document.body.clientWidth;
+    height = document.body.scrollHeight;
     console.log(width);
-    if (width <= 768) {
-        backToTop.classList.add('show-backToTop');
+    console.log("!!!!");
+    console.log(height);
+    if (width <= 768 && (window.top.length >= 300 || window.scrollY >= 300)) {
+        backToTop.style.display = 'flex';
     }
-    if (width > 768) {
-        backToTop.classList.remove('show-backToTop');
+    if (width > 768 || (window.top.length < 300 || window.scrollY < 300)) {
+        backToTop.style.display = 'none';
     }
     backToTop.addEventListener('click', function() {
-        backToTop.classList.remove('show-backToTop');
+        backToTop.style.display = 'none';
     });
-
-    // console.log(`Width при resize = ${width}`);
-    // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
-    //steps = (document.querySelector('').clientWidth <= 768)
-    // console.log(steps());
-    //step = Math.round((slider.scrollWidth - slider.clientWidth) / steps());
-    // console.log(`STEP${step}`);
+    window.addEventListener('scroll', function() {
+        if ((window.scrollY < 300) || (width > 768)) {
+            backToTop.style.display = 'none';
+        }
+        if ((window.scrollY >= 300) && (width <= 768)) {
+            backToTop.style.display = 'flex';
+        }
+    });
+    // if ((width <= 768)) {
+    //     backToTop.style.display = 'flex';
+    // }
 }
 resize();

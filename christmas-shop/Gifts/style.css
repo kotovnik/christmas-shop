@@ -519,7 +519,7 @@ body {
     position: fixed;
     z-index: 100;
     bottom: 20px;
-    right: 20px;
+    right: 8px;
     width: 56px;
     height: 56px;
     justify-content: center;
@@ -527,9 +527,6 @@ body {
     border-radius: 100px;
     border: 1px solid var(--Primary);
     background: var(--Static-White);
-}
-.show-backToTop {
-    display: flex;
 }
 /* MEDIA */
 @media screen and (max-width: 1060px) {
