@@ -182,28 +182,34 @@ shadowAll.addEventListener('click', function() {
 
 // TIMER
 let newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
-let thisMoment = new Date();
-let timeDifference = newYear - thisMoment;
-console.log(newYear);
-console.log(thisMoment);
-console.log(timeDifference); // 2471710294
-let days = Math.floor(timeDifference / 86400000);
-console.log(days); // 28days
-let hours = Math.floor((timeDifference % 86400000) / 3600000);
-console.log(hours); // 14hours
-let minutes = Math.floor((timeDifference % 3600000) / 60000);
-console.log(minutes); // 26minutes
-let seconds = Math.floor((timeDifference % 60000) / 1000);
-console.log(seconds); // 40seconds
+const timerForEverySeconds = setInterval(function() {
+    let thisMoment = new Date();
+    let timeDifference = newYear - thisMoment;
+    console.log(newYear);
+    console.log(thisMoment);
+    console.log(timeDifference); // 2471710294
+    let days = Math.floor(timeDifference / 86400000);
+    console.log(days); // 28days
+    let hours = Math.floor((timeDifference % 86400000) / 3600000);
+    console.log(hours); // 14hours
+    let minutes = Math.floor((timeDifference % 3600000) / 60000);
+    console.log(minutes); // 26minutes
+    let seconds = Math.floor((timeDifference % 60000) / 1000);
+    console.log(seconds); // 40seconds
+    const day = document.querySelector('.days');
+    day.innerHTML = days;
+    const hour = document.querySelector('.hours');
+    hour.innerHTML = hours;
+    const minute = document.querySelector('.minutes');
+    minute.innerHTML = minutes;
+    const second = document.querySelector('.seconds');
+    second.innerHTML = seconds;
+}, 1000);
 
-const day = document.querySelector('.days');
-day.innerHTML = days;
-const hour = document.querySelector('.hours');
-hour.innerHTML = hours;
-const minute = document.querySelector('.minutes');
-minute.innerHTML = minutes;
-const second = document.querySelector('.seconds');
-second.innerHTML = seconds;
+
+
+
+
 
 
 
