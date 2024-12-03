@@ -305,8 +305,7 @@ body {
     transform: translateX(0%);
 } */
 .slider-text {
-    /* color: var(--Static-White); */
-    color: var(--Dark);
+    color: var(--Static-White);
     text-align: center;
     font-family: "Montserrat", sans-serif;
     font-size: 80px;
