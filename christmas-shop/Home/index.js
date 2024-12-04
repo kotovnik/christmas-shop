@@ -28,43 +28,36 @@ document.addEventListener("click", function (link) {
 // SLIDER - SLIDER - SLIDER = 18 points
 const sliderBtnLeft = document.querySelector('#left');
 const sliderBtnRight = document.querySelector('#right');
+const sliderWrapper = document.querySelector('.slider');
 const slider = document.querySelector('.slider-wrapper');
+sliderBtnLeft.addEventListener('click', moveL);
+sliderBtnRight.addEventListener('click', moveR);
 window.addEventListener('resize', resize);
-// let width;
-// let count = 0;
 let steps;
 let stepWidth;
 let currentStep = 0;
-
 function resize() {
-    slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
+    slider.style.transform = `translateX(0px)`;
+    sliderBtnRight.classList.remove("disabled-btn");
+    currentStep = 0;
+    // slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
     sliderBtnLeft.classList.add("disabled-btn");
-    // console.log('resize');
     // width = slider.clientWidth;
     // console.log(`Width при resize = ${width}`);
     // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
-    // steps = (document.querySelector('.slider').clientWidth <= 768) ?
-    // () => 6 :
-    // () => 3;
     steps = (document.querySelector('.slider').clientWidth <= 768) ? 6 : 3;
     console.log("steps: ", steps);
     stepWidth = Math.round((slider.scrollWidth - slider.clientWidth) / steps);
     console.log("stepWidth: ", stepWidth);
-    console.log("slider.scrollWidth: ", slider.scrollWidth);
-    console.log("slider.clientWidth: ", slider.clientWidth);
+    console.log("slider.scrollWidth: ", slider.scrollWidth); // 1989 - длина слайдера
+    console.log("slider.clientWidth: ", slider.clientWidth); // 1276 при максимальном
     // console.log(`STEP${stepWidth}`);
 }
 resize();
-// console.log(slider.clientWidth); // 1276 при максимальном
-// console.log(slider.scrollWidth); // 1989 - длина слайдера
 // console.log(`slider.scrollLeft ${slider.scrollLeft}`); // scrollLeft-ширина прокрутки
 
-sliderBtnLeft.addEventListener('click', moveL);
-sliderBtnRight.addEventListener('click', moveR);
 function moveR() {
-    // count++;
-    // animationSliderRight();
-    // console.log(count);
+    // animationSliderRight();;
     // slider.scrollLeft += stepWidth;
     // slider.classList.add('transition-left');
     console.log("[moveR] currentStep: ", currentStep);
@@ -79,9 +72,7 @@ function moveR() {
     }
 }
 function moveL() {
-    // count++;
     // animationSliderLeft();
-    // console.log(count);
     // slider.scrollLeft -= stepWidth;
     // slider.classList.add('transition-right');
     console.log("[moveL] currentStep: ", currentStep);
@@ -99,7 +90,7 @@ function moveL() {
 function updateSliderPosition() {
     console.log("updateSliderPosition: ", currentStep * stepWidth);
     slider.style.transform = `translateX(-${currentStep * stepWidth}px)`;
-  }
+}
 // slider.addEventListener('animationend', (animation) => {
 //     // console.log("заходит"); // появляется
 //     if (animation.animationName === 'move-left') {

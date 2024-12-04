@@ -292,7 +292,7 @@ body {
 }
 .slider-wrapper {
     display: flex;
-    /* position: relative; */
+    position: relative;
     /* overflow: hidden; */
     padding: 0;
     /* width: 1276px; */
