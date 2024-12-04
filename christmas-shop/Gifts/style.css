@@ -332,11 +332,11 @@ body {
     align-items: center;
     gap: 8px;
 }
-.snow-box {
+/* .snow-box {
     display: flex;
     width: 16px;
     height: 16px;
-}
+} */
 .chest-box {
     display: flex;
     align-self: end;
@@ -347,11 +347,11 @@ body {
     width: 40px;
     height: 40px;
 }
-.snow-box {
+/* .snow-box {
     display: flex;
     width: 16px;
     height: 16px;
-}
+} */
 .card-img {
     width: 100%;
 }

@@ -118,6 +118,67 @@ async function getData() {
                 const superpowerDream = modalWindow.querySelector("#superpower-dream");
                 superpowerDream.innerHTML = item.superpowers.dream;
 
+                const snowflakeBox = modalWindow.querySelector('#live-icon-box'); // контейнер картинок create-icon-box
+                const snowflakeBoxCreate = modalWindow.querySelector('#create-icon-box');
+                const snowflakeBoxLove = modalWindow.querySelector('#love-icon-box');
+                const snowflakeBoxDream = modalWindow.querySelector('#dream-icon-box');
+
+                snowflakeBox.innerHTML = '';
+                snowflakeBoxCreate.innerHTML = '';
+                snowflakeBoxLove.innerHTML = '';
+                snowflakeBoxDream.innerHTML = '';
+
+                for (let i = 0; i < item.superpowers.live[1]; i += 1) {
+                    // console.log("itteration: ", i);
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
+                    snowflakeBox.appendChild(snowflakeModal);
+                }
+                for (k = 0; k < (5 - item.superpowers.live[1]); k += 1) {
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
+                    snowflakeBox.appendChild(snowflakeModal);
+                }
+                for (let i = 0; i < item.superpowers.create[1]; i += 1) {
+                    // console.log("itteration: ", i);
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
+                    snowflakeBoxCreate.appendChild(snowflakeModal);
+                }
+                for (k = 0; k < (5 - item.superpowers.create[1]); k += 1) {
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
+                    snowflakeBoxCreate.appendChild(snowflakeModal);
+                }
+                for (let i = 0; i < item.superpowers.love[1]; i += 1) {
+                    // console.log("itteration: ", i);
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
+                    snowflakeBoxLove.appendChild(snowflakeModal);
+                }
+                for (k = 0; k < (5 - item.superpowers.love[1]); k += 1) {
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
+                    snowflakeBoxLove.appendChild(snowflakeModal);
+                }
+                for (let i = 0; i < item.superpowers.dream[1]; i += 1) {
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
+                    snowflakeBoxDream.appendChild(snowflakeModal);
+                }
+                for (k = 0; k < (5 - item.superpowers.dream[1]); k += 1) {
+                    const snowflakeModal = document.createElement('img');
+                    snowflakeModal.classList.add("modal-icon");
+                    snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
+                    snowflakeBoxDream.appendChild(snowflakeModal);
+                }
             });
         })
 
