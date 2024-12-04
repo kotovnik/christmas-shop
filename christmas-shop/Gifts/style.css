@@ -24,6 +24,7 @@
     --Static-White-20: rgba(255, 255, 255, 0.2);
     --Static-White-40: rgba(255, 255, 255, 0.4);
     --Content-Background: rgba(236, 243, 248);
+    --Overlay: rgba(24, 28, 41, 0.80);
     --Tag-Purple: rgba(67, 97, 255);
     --Tag-Green: rgba(6, 164, 79);
     --Tag-Pink: rgba(255, 67, 247);
@@ -246,9 +247,9 @@ body {
     width: 100vw; */
     height: 100%;
     width: 100%;
-    background: #000;
-    opacity: 0.6;
-    z-index: 10;
+    background: var(--Overlay);
+    /* opacity: 0.8; */
+    z-index: 200;
 }
 .body-hidden {
     overflow: hidden;
@@ -259,8 +260,9 @@ body {
     justify-content: center;
     position: fixed; /* центрирование по оси y */
     top: 50%; /* центрирование по оси y */
-    margin-top: -257px; /* центрирование по оси y */
-    z-index: 100;
+    /* margin-top: -257px; */
+    margin: -257px 8px auto 8px; /* центрирование по оси y */
+    z-index: 500;
     max-width: 400px;
     height: auto;
     flex-direction: column;
@@ -518,7 +520,7 @@ body {
     /* display: flex; */
     position: fixed;
     z-index: 100;
-    bottom: 20px;
+    bottom: 8px;
     right: 8px;
     width: 56px;
     height: 56px;
@@ -558,9 +560,13 @@ body {
         z-index: 5;
     }
     .nav-list {
+        position: fixed;
+        top: 50%;
+        justify-content: center;
         flex-direction: column;
         align-items: center;
         margin: auto;
+        margin-top: -100px;
         padding: 0;
     }
     .nav-link {

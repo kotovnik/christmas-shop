@@ -27,12 +27,13 @@ document.addEventListener("click", function (link) {
 // CARDS
 const cardContainer = document.querySelector(".best-gifts-container-cards");
 // работа с json
+let arrayOfCards = [];
 async function getData() {
     console.log("getData started");
     try {
         const url = "../json/gifts.json";
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
-        const arrayOfCards = await respon.json(); // получить данные из body
+        arrayOfCards = await respon.json(); // получить данные из body
         cardContainer.innerHTML = '';
         arrayOfCards.map((item) => {
             const card = document.createElement('div');

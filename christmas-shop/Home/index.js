@@ -115,13 +115,13 @@ sliderBtnRight.addEventListener('click', moveR);
 // CARDS
 const cardContainer = document.querySelector(".best-gifts-container-cards");
 // работа с json
-
+let arrayOfCards = [];
 async function getData() {
     // console.log("getData started");
     try {
         const url = "../json/gifts.json";
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
-        const arrayOfCards = await respon.json(); // получить данные из body
+        arrayOfCards = await respon.json(); // получить данные из body
         cardContainer.innerHTML = '';
         for (let i = 0; i < 4; i += 1) {
             const item = arrayOfCards[getRandomInt(36)];
