@@ -74,7 +74,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.3; /* 15.6px */
+    line-height: 1.3;
     letter-spacing: 0.6px;
     text-transform: uppercase;
 }
@@ -105,7 +105,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.3; /* 15.6px */
+    line-height: 1.3;
     letter-spacing: 0.6px;
     text-transform: uppercase;
     padding: 12px 20px;
@@ -146,18 +146,17 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1; /* 24px */
+    line-height: 1;
     letter-spacing: 1.2px;
 }
 .hero-title {
     color: var(--Static-White);
     text-align: center;
-    /* Header 1 */
     font-family: "Montserrat", sans-serif;
     font-size: 32px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.5; /* 48px */
+    line-height: 1.5;
     letter-spacing: 5.76px;
     text-transform: uppercase;
 }
@@ -175,7 +174,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.3; /* 15.6px */
+    line-height: 1.3;
     letter-spacing: 0.6px;
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
@@ -187,7 +186,6 @@ body {
     justify-content: center;
     flex-direction: row;
     align-items: center;
-    /* flex: 1 0 0; */
     background-image: url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center;
     background-size: cover;
@@ -215,17 +213,16 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.0; /* 24px */
+    line-height: 1.0;
     letter-spacing: 1.2px;
 }
 .about-title {
     color: var(--Dark);
-    /* Header 2 */
     font-family: "Montserrat", sans-serif;
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
@@ -235,10 +232,9 @@ body {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.48; /* 23.68px */
+    line-height: 1.48;
 }
 .about-img-wrapper {
-    /* width: 638px; */
     width: 50%;
     height: 528px;
     border-radius: 20px;
@@ -250,21 +246,16 @@ body {
 .slider {
     display: flex;
     overflow: hidden;
-    /* padding: 60px 8px; */
     padding: 60px 82px;
     gap: 20px;
-    /* justify-content: center; */
     flex-direction: column;
-    /* align-items: center; */
     background-image: url(../../christmas-shop/assets/images/bg-snow.png);
     background-position: center;
     background-size: cover;
     background-color: var(--Primary);
-    /* transition: transform 0.5s ease; */
 }
 .slider-title-wrapper {
     display: flex;
-    /* max-width: 426px; */
     flex-direction: column;
     align-items: center;
     gap: 12px;
@@ -276,7 +267,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.0; /* 24px */
+    line-height: 1.0;
     letter-spacing: 1.2px;
 }
 .slider-title {
@@ -286,27 +277,18 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
 .slider-wrapper {
     display: flex;
     position: relative;
-    /* overflow: hidden; */
     padding: 0;
-    /* width: 1276px; */
-    /* object-fit: cover; */
     align-items: center;
     gap: 20px;
     transition: transform 0.5s ease;
 }
-/* .fix-right {
-    left: -709px;
-}
-.fix-left {
-    transform: translateX(0%);
-} */
 .slider-text {
     color: var(--Static-White);
     text-align: center;
@@ -342,7 +324,6 @@ body {
 .slider-btn-wrapper {
     display: flex;
     align-self: end;
-    /* margin-right: 74px; */
     align-items: center;
     gap: 20px;
 }
@@ -395,7 +376,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.0; /* 24px */
+    line-height: 1.0;
     letter-spacing: 1.2px;
 }
 .best-gifts-title {
@@ -405,7 +386,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
@@ -432,24 +413,19 @@ body {
     position: fixed;
     left: 0;
     top: 0;
-    /* height: 100vh;
-    width: 100vw; */
     height: 100%;
     width: 100%;
     background: var(--Overlay);
-    /* opacity: 0.8; */
     z-index: 10;
 }
 .body-hidden {
     overflow: hidden;
 }
 .modal-window {
-    /* display: flex; */
     display: none;
     justify-content: center;
-    position: fixed; /* центрирование по оси y */
-    top: 50%; /* центрирование по оси y */
-    /* margin-top: -257px; */
+    position: fixed;
+    top: 50%;
     margin: -257px 8px auto 8px;
     z-index: 500;
     max-width: 400px;
@@ -494,7 +470,7 @@ body {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.48; /* 23.68px */
+    line-height: 1.48;
 }
 .title-modal-info {
     margin-top: 12px;
@@ -503,7 +479,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.30; /* 15.6px */
+    line-height: 1.30;
     letter-spacing: 0.6px;
     text-transform: uppercase;
 }
@@ -545,7 +521,6 @@ body {
 }
 .card-img {
     width: 100%;
-    /* height: 230px; */
 }
 .card-content {
     display: flex;
@@ -573,7 +548,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.3; /* 15.6px */
+    line-height: 1.3;
     letter-spacing: 0.6px;
     text-transform: uppercase;
 }
@@ -583,7 +558,7 @@ body {
     font-size: 16px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 24.32px */
+    line-height: 1.52;
     letter-spacing: 1.28px;
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
@@ -628,7 +603,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
@@ -645,7 +620,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.0; /* 24px */
+    line-height: 1.0;
     letter-spacing: 1.2px;
 }
 .timer-container {
@@ -677,7 +652,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
@@ -688,7 +663,7 @@ body {
     font-size: 12px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.3; /* 15.6px */
+    line-height: 1.3;
     letter-spacing: 0.6px;
     text-transform: uppercase;
 }
@@ -729,7 +704,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 36.48px */
+    line-height: 1.52;
     letter-spacing: 3.84px;
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
@@ -741,7 +716,7 @@ body {
     font-size: 16px;
     font-style: normal;
     font-weight: 600;
-    line-height: 1.52; /* 24.32px */
+    line-height: 1.52;
     letter-spacing: 1.28px;
     text-transform: uppercase;
     transition: all 0.5s ease-in-out;
@@ -776,7 +751,7 @@ body {
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.48; /* 23.68px */
+    line-height: 1.48;
 }
 .footer-caption {
     color: var(--Dark);
@@ -785,7 +760,7 @@ body {
     font-size: 24px;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.0; /* 24px */
+    line-height: 1.0;
     letter-spacing: 1.2px;
     text-decoration: none;
     transition: all 0.5s ease-in-out;
@@ -902,10 +877,6 @@ body {
         width: 100%;
     }
 }
-/* @media (hover: hover) { … }
-@media (any-pointer: fine) {Основной механизм ввода включает в себя точное указательное устройство, например, мышь.}
-media (hover:hover){} или @media (hover:none){}
-@media (pointer: coarse) { … } все устройства менее 768 px без ховера */
 @media (hover: hover) {
     .chest-box:hover {
         cursor: pointer;
@@ -974,22 +945,4 @@ media (hover:hover){} или @media (hover:none){}
         color: var(--Primary);
         transition: all 0.5s ease-in-out;
     }
-}
-@keyframes move-right {
-    from {transform: translateX(0%);}
-    to {transform: translateX(100%);}
-}
-.transition-right {
-    /* animation-name: move-right; */
-    transform: translateX(100%);
-    animation-duration: 1s;
-}
-@keyframes move-left {
-    from {transform: translateX(100%);}
-    to {transform: translateX(0%);}
-}
-.transition-left {
-    /* animation-name: move-left; */
-    transform: translateX(-100%);
-    animation-duration: 1s;
 }

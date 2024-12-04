@@ -126,13 +126,8 @@ const header = document.querySelector('.header-wrapper');
 let width;
 let height;
 function resize() {
-    // slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
-    // console.log('resize');
     width = document.body.clientWidth;
     height = document.body.scrollHeight;
-    // console.log(width);
-    // console.log(header.scrollTop)
-    // console.log(height);
     if (width <= 768 && (window.top.length >= 300 || window.scrollY >= 300)) {
         backToTop.style.display = 'flex';
     }
@@ -150,9 +145,6 @@ function resize() {
             backToTop.style.display = 'flex';
         }
     });
-    // if ((width <= 768)) {
-    //     backToTop.style.display = 'flex';
-    // }
 }
 resize();
 
@@ -198,18 +190,5 @@ function pushedBtn(pushed) {
 tabs.forEach(tabBtn => {
     tabBtn.addEventListener('click', pushedBtn);
 })
-paragraphForWork.forEach(pForWork => {
-    const parent = pForWork.parentElement;
-    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
-})
-paragraphForHealth.forEach(pForHealth => {
-    const parent = pForHealth.parentElement;
-    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
-})
 
-paragraphForHarmony.forEach(ForHarmony => {
-    const parent = ForHarmony.parentElement;
-    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
-    console.log('parentOfParent', parentOfParent);
-})
 

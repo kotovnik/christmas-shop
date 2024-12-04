@@ -37,29 +37,21 @@ let steps;
 let stepWidth;
 let currentStep = 0;
 function resize() {
-    slider.style.transform = `translateX(0px)`;
+    slider.style.transform = `translateX(0px)`; // при изменении ширины окна позиция слайдера обнуляется
     sliderBtnRight.classList.remove("disabled-btn");
     currentStep = 0;
-    // slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
     sliderBtnLeft.classList.add("disabled-btn");
-    // width = slider.clientWidth;
-    // console.log(`Width при resize = ${width}`);
-    // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
     steps = (document.querySelector('.slider').clientWidth <= 768) ? 6 : 3;
     console.log("steps: ", steps);
     stepWidth = Math.round((slider.scrollWidth - slider.clientWidth) / steps);
     console.log("stepWidth: ", stepWidth);
     console.log("slider.scrollWidth: ", slider.scrollWidth); // 1989 - длина слайдера
     console.log("slider.clientWidth: ", slider.clientWidth); // 1276 при максимальном
-    // console.log(`STEP${stepWidth}`);
 }
 resize();
-// console.log(`slider.scrollLeft ${slider.scrollLeft}`); // scrollLeft-ширина прокрутки
 
 function moveR() {
-    // animationSliderRight();;
     // slider.scrollLeft += stepWidth;
-    // slider.classList.add('transition-left');
     console.log("[moveR] currentStep: ", currentStep);
     if (currentStep < steps) {
         currentStep++;
@@ -72,9 +64,6 @@ function moveR() {
     }
 }
 function moveL() {
-    // animationSliderLeft();
-    // slider.scrollLeft -= stepWidth;
-    // slider.classList.add('transition-right');
     console.log("[moveL] currentStep: ", currentStep);
     if (currentStep > 0) {
         currentStep--;
@@ -91,15 +80,7 @@ function updateSliderPosition() {
     console.log("updateSliderPosition: ", currentStep * stepWidth);
     slider.style.transform = `translateX(-${currentStep * stepWidth}px)`;
 }
-// slider.addEventListener('animationend', (animation) => {
-//     // console.log("заходит"); // появляется
-//     if (animation.animationName === 'move-left') {
-//         slider.classList.remove('transition-left');
-//     }
-//     if (animation.animationName === 'move-right') {
-//         slider.classList.remove('transition-right');
-//     }
-// });
+
 sliderBtnLeft.addEventListener('click', moveL);
 sliderBtnRight.addEventListener('click', moveR);
 
@@ -186,7 +167,6 @@ console.log(cards);
 cards.forEach(function (card) {
     console.log('CARD', card);
     card.addEventListener("click", function () {
-        // console.log('клаик срабатывает');
         shadowAll.classList.add('shadow');
         document.body.classList.add('body-hidden');
         modalWindow.classList.add('show');
@@ -208,17 +188,10 @@ let newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
 const timerForEverySeconds = setInterval(function() {
     let thisMoment = new Date();
     let timeDifference = newYear - thisMoment;
-    // console.log(newYear);
-    // console.log(thisMoment);
-    // console.log(timeDifference); // 2471710294
     let days = Math.floor(timeDifference / 86400000);
-    // console.log(days); // 28days
     let hours = Math.floor((timeDifference % 86400000) / 3600000);
-    // console.log(hours); // 14hours
     let minutes = Math.floor((timeDifference % 3600000) / 60000);
-    // console.log(minutes); // 26minutes
     let seconds = Math.floor((timeDifference % 60000) / 1000);
-    // console.log(seconds); // 40seconds
     const day = document.querySelector('.days');
     day.innerHTML = days;
     const hour = document.querySelector('.hours');
