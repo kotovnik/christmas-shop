@@ -137,13 +137,34 @@ async function getData() {
             card.appendChild(cardContent);
 
             cardContainer.appendChild(card);
-            // console.log('cardText', item.category);
-            // console.log('card-title', item.name);
-        }
 
+            card.addEventListener("click", function () {
+                shadowAll.classList.add('shadow');
+                document.body.classList.add('body-hidden');
+                modalWindow.classList.add('show');
+
+                const modalCardImg = modalWindow.querySelector(".card-img");
+                if (item.category === "For Work") {
+                    modalCardImg.src = "../assets/images/gift-for-work.png";
+                } else  if (item.category === "For Health") {
+                    modalCardImg.src = "../assets/images/gift-for-health.png";
+                } else  if (item.category === "For Harmony") {
+                    modalCardImg.src = "../assets/images/gift-for-harmony.png";
+                }
+
+                const modalCardText = modalWindow.querySelector(".card-text");
+                modalCardText.innerHTML = item.category;
+                if (item.category === "For Work") {
+                    modalCardText.classList.add('for-work');
+                } else  if (item.category === "For Health") {
+                    modalCardText.classList.add('for-health');
+                } else  if (item.category === "For Harmony") {
+                    modalCardText.classList.add('for-harmony');
+                }
+            });
+        }
         // console.log('getData: data:', arrayOfCards);
         // console.log('name', arrayOfCards);
-
         return arrayOfCards;
     } catch (error) { // шаблон для отлова ошибок
         console.log(error);
@@ -164,14 +185,13 @@ const modalWindow = document.querySelector('.modal-window');
 const chestBox = document.querySelector('.chest-box');
 console.log(cards);
 
-cards.forEach(function (card) {
-    console.log('CARD', card);
-    card.addEventListener("click", function () {
-        shadowAll.classList.add('shadow');
-        document.body.classList.add('body-hidden');
-        modalWindow.classList.add('show');
-    });
-});
+// cards.forEach(function (card) {
+//     card.addEventListener("click", function () {
+//         shadowAll.classList.add('shadow');
+//         document.body.classList.add('body-hidden');
+//         modalWindow.classList.add('show');
+//     });
+// });
 chestBox.addEventListener('click', function() {
     shadowAll.classList.remove('shadow');
     document.body.classList.remove('body-hidden');

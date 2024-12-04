@@ -35,9 +35,10 @@ async function getData() {
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
         arrayOfCards = await respon.json(); // получить данные из body
         cardContainer.innerHTML = '';
-        arrayOfCards.map((item) => {
+        arrayOfCards.map((item, index) => {
             const card = document.createElement('div');
             card.classList.add("card");
+            // card.id = index;
 
             const imgWrap = document.createElement('div');
             imgWrap.classList.add('card-img-wrapper');
@@ -76,12 +77,39 @@ async function getData() {
             card.appendChild(cardContent);
 
             cardContainer.appendChild(card);
-            console.log('cardText', item.category);
-            console.log('card-title', item.name);
+            // console.log('cardText', item.category);
+            // console.log('card-title', item.name);
+
+            card.addEventListener("click", function () {
+                shadowAll.classList.add('shadow');
+                document.body.classList.add('body-hidden');
+                modalWindow.classList.add('show');
+
+                const modalCardImg = modalWindow.querySelector(".card-img");
+                if (item.category === "For Work") {
+                    modalCardImg.src = "../assets/images/gift-for-work.png";
+                } else  if (item.category === "For Health") {
+                    modalCardImg.src = "../assets/images/gift-for-health.png";
+                } else  if (item.category === "For Harmony") {
+                    modalCardImg.src = "../assets/images/gift-for-harmony.png";
+                }
+
+                const modalCardText = modalWindow.querySelector(".card-text");
+                modalCardText.innerHTML = item.category;
+                if (item.category === "For Work") {
+                    modalCardText.classList.add('for-work');
+                } else  if (item.category === "For Health") {
+                    modalCardText.classList.add('for-health');
+                } else  if (item.category === "For Harmony") {
+                    modalCardText.classList.add('for-harmony');
+                }
+
+
+            });
         })
 
-        console.log('getData: data:', arrayOfCards);
-        console.log('name', arrayOfCards);
+        // console.log('getData: data:', arrayOfCards);
+        // console.log('name', arrayOfCards);
 
         return arrayOfCards;
     } catch (error) { // шаблон для отлова ошибок
@@ -94,30 +122,31 @@ window.onload = function () {
 };
 // MODAL MODAL MODAL MODAL 18 points
 const shadowAll = document.querySelector('.all');
-const cards = document.querySelectorAll('.best-gifts-container-cards');
+// const cards = document.querySelectorAll('.card');
 const modalWindow = document.querySelector('.modal-window');
 const chestBox = document.querySelector('.chest-box');
-console.log(cards);
+// console.log("cards: ", cards);
 
-cards.forEach(function (card) {
-    console.log('CARD', card);
-    card.addEventListener("click", function () {
-        // console.log('клаик срабатывает');
-        shadowAll.classList.add('shadow');
-        document.body.classList.add('body-hidden');
-        modalWindow.classList.add('show');
-    });
-});
+// cards.forEach(function (card ) {
+//     card.addEventListener("click", function () {
+//         shadowAll.classList.add('shadow');
+//         document.body.classList.add('body-hidden');
+//         modalWindow.classList.add('show');
+//     });
+// });
+
 chestBox.addEventListener('click', function() {
     shadowAll.classList.remove('shadow');
     document.body.classList.remove('body-hidden');
     modalWindow.classList.remove('show');
 });
+
 shadowAll.addEventListener('click', function() {
     shadowAll.classList.remove('shadow');
     document.body.classList.remove('body-hidden');
     modalWindow.classList.remove('show');
 });
+
 // BUTTON BACK TO TOP
 window.addEventListener('resize', resize);
 const backToTop = document.querySelector('.back-to-top');
