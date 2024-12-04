@@ -352,13 +352,21 @@ body {
     justify-content: center;
     align-items: center;
     border-radius: 20px;
-    border: 1px solid var(--Static-White-40);
+    border: 1px solid var(--Static-White);
     background-color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
 .disabled-btn {
-    border: 1px solid var(--Static-White);
-    cursor: none;
+    pointer-events: none;
+    cursor: default;
+    display: flex;
+    width: 56px;
+    height: 56px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid var(--Static-White-40);
+    background-color: var(--Primary);
 }
 /* BEST GIFTS */
 .best-gifts {
@@ -923,6 +931,11 @@ media (hover:hover){} или @media (hover:none){}
         transition: all 0.5s ease-in-out;
     }
     .right:hover svg path {
+        cursor: pointer;
+        stroke: var(--Primary);
+        transition: all 0.5s ease-in-out;
+    }
+    .left:hover svg path {
         cursor: pointer;
         stroke: var(--Primary);
         transition: all 0.5s ease-in-out;

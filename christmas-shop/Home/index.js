@@ -26,8 +26,8 @@ document.addEventListener("click", function (link) {
     };
 });
 // SLIDER - SLIDER - SLIDER = 18 points
-const sliderBtnLeft = document.querySelector('.left');
-const sliderBtnRight = document.querySelector('.right');
+const sliderBtnLeft = document.querySelector('#left');
+const sliderBtnRight = document.querySelector('#right');
 const slider = document.querySelector('.slider-wrapper');
 window.addEventListener('resize', resize);
 // let width;
