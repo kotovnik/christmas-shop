@@ -248,7 +248,7 @@ body {
 /* SLIDER */
 .slider {
     display: flex;
-    /* overflow: hidden; */
+    overflow: hidden;
     /* padding: 60px 8px; */
     padding: 60px 82px;
     gap: 20px;
@@ -292,12 +292,13 @@ body {
 .slider-wrapper {
     display: flex;
     /* position: relative; */
-    overflow: hidden;
+    /* overflow: hidden; */
     padding: 0;
     /* width: 1276px; */
     /* object-fit: cover; */
     align-items: center;
     gap: 20px;
+    transition: transform 0.5s ease;
 }
 /* .fix-right {
     left: -709px;
@@ -357,6 +358,7 @@ body {
 }
 .disabled-btn {
     border: 1px solid var(--Static-White);
+    cursor: none;
 }
 /* BEST GIFTS */
 .best-gifts {
@@ -959,7 +961,8 @@ media (hover:hover){} или @media (hover:none){}
     to {transform: translateX(100%);}
 }
 .transition-right {
-    animation-name: move-right;
+    /* animation-name: move-right; */
+    transform: translateX(100%);
     animation-duration: 1s;
 }
 @keyframes move-left {
@@ -967,6 +970,7 @@ media (hover:hover){} или @media (hover:none){}
     to {transform: translateX(0%);}
 }
 .transition-left {
-    animation-name: move-left;
+    /* animation-name: move-left; */
+    transform: translateX(-100%);
     animation-duration: 1s;
 }

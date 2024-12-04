@@ -30,22 +30,29 @@ const sliderBtnLeft = document.querySelector('.left');
 const sliderBtnRight = document.querySelector('.right');
 const slider = document.querySelector('.slider-wrapper');
 window.addEventListener('resize', resize);
-let width;
-let count = 0;
+// let width;
+// let count = 0;
 let steps;
-let step;
+let stepWidth;
+let currentStep = 0;
+
 function resize() {
     slider.scrollLeft = 0; // при изменении ширины окна позиция слайдера обнуляется
+    sliderBtnLeft.classList.add("disabled-btn");
     // console.log('resize');
-    width = slider.clientWidth;
+    // width = slider.clientWidth;
     // console.log(`Width при resize = ${width}`);
     // console.log(`widthWindow = ${document.querySelector('.slider').clientWidth}`)
-    steps = (document.querySelector('.slider').clientWidth <= 768) ?
-    () => 6 :
-    () => 3;
-    // console.log(steps());
-    step = Math.round((slider.scrollWidth - slider.clientWidth) / steps());
-    // console.log(`STEP${step}`);
+    // steps = (document.querySelector('.slider').clientWidth <= 768) ?
+    // () => 6 :
+    // () => 3;
+    steps = (document.querySelector('.slider').clientWidth <= 768) ? 6 : 3;
+    console.log("steps: ", steps);
+    stepWidth = Math.round((slider.scrollWidth - slider.clientWidth) / steps);
+    console.log("stepWidth: ", stepWidth);
+    console.log("slider.scrollWidth: ", slider.scrollWidth);
+    console.log("slider.clientWidth: ", slider.clientWidth);
+    // console.log(`STEP${stepWidth}`);
 }
 resize();
 // console.log(slider.clientWidth); // 1276 при максимальном
@@ -58,25 +65,50 @@ function moveR() {
     // count++;
     // animationSliderRight();
     // console.log(count);
-    slider.scrollLeft += step;
-    slider.classList.add('transition-left');
+    // slider.scrollLeft += stepWidth;
+    // slider.classList.add('transition-left');
+    console.log("[moveR] currentStep: ", currentStep);
+    if (currentStep < steps) {
+        currentStep++;
+        updateSliderPosition();
+      }
+    if (currentStep === steps) {
+        sliderBtnRight.classList.add("disabled-btn");
+    } else {
+        sliderBtnLeft.classList.remove("disabled-btn");
+    }
 }
 function moveL() {
     // count++;
     // animationSliderLeft();
     // console.log(count);
-    slider.scrollLeft -= step;
-    slider.classList.add('transition-right');
+    // slider.scrollLeft -= stepWidth;
+    // slider.classList.add('transition-right');
+    console.log("[moveL] currentStep: ", currentStep);
+    if (currentStep > 0) {
+        currentStep--;
+        updateSliderPosition();
+      }
+    if (currentStep === 0) {
+        sliderBtnLeft.classList.add("disabled-btn");
+    } else {
+        sliderBtnRight.classList.remove("disabled-btn");
+    }
+
 }
-slider.addEventListener('animationend', (animation) => {
-    // console.log("заходит"); // появляется
-    if (animation.animationName === 'move-left') {
-        slider.classList.remove('transition-left');
-    }
-    if (animation.animationName === 'move-right') {
-        slider.classList.remove('transition-right');
-    }
-});
+function updateSliderPosition() {
+    console.log("updateSliderPosition: ", currentStep * stepWidth);
+    slider.style.transform = `translateX(-${currentStep * stepWidth}px)`;
+  }
+// slider.addEventListener('animationend', (animation) => {
+//     // console.log("заходит"); // появляется
+//     if (animation.animationName === 'move-left') {
+//         slider.classList.remove('transition-left');
+//     }
+//     if (animation.animationName === 'move-right') {
+//         slider.classList.remove('transition-right');
+//     }
+// });
 sliderBtnLeft.addEventListener('click', moveL);
 sliderBtnRight.addEventListener('click', moveR);
 

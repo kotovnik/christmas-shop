@@ -32,8 +32,7 @@ async function getData() {
     try {
         const url = "../json/gifts.json";
         const respon = await fetch(url); // async -await - синтаксический сахар фуи
-        const data = await respon.json(); // получить данные из body
-        const arrayOfCards = data;
+        const arrayOfCards = await respon.json(); // получить данные из body
         cardContainer.innerHTML = '';
         arrayOfCards.map((item) => {
             const card = document.createElement('div');
@@ -162,10 +161,54 @@ const tabAll = document.querySelector('.tab-all');
 const tabForWork = document.querySelector('.tab-for-work');
 const tabForHeakth = document.querySelector('.tab-for-health');
 const tabForHarmony = document.querySelector('.tab-for-harmony');
+
+const paragraphForWork = document.querySelectorAll('.for-work');
+const paragraphForHealth = document.querySelectorAll('.for-health');
+const paragraphForHarmony = document.querySelectorAll('for-harmony');
+
 function pushedBtn(pushed) {
     tabs.forEach(tabButton => tabButton.classList.remove('non-interactive'));
+
+    let cardClass = "card-text";
+    if (pushed.target.classList.contains('tab-for-work')){
+        console.log('This is tab-for-work !!!!!');
+        cardClass = "for-work"
+    }
+    if (pushed.target.classList.contains('tab-for-health')){
+        console.log('This is tab-for-health !!!!!');
+        cardClass = "for-health"
+    }
+    if (pushed.target.classList.contains('tab-for-harmony')){
+        console.log('This is tab-for-harmony !!!!!');
+        cardClass = "for-harmony"
+    }
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => {
+        const paragraphElement = card.querySelector('p.'+cardClass);
+        if (paragraphElement){
+            card.style.display = "flex"
+        } else {
+            card.style.display = "none"
+        }
+    })
+
     pushed.target.classList.add('non-interactive');
 }
 tabs.forEach(tabBtn => {
     tabBtn.addEventListener('click', pushedBtn);
 })
+paragraphForWork.forEach(pForWork => {
+    const parent = pForWork.parentElement;
+    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
+})
+paragraphForHealth.forEach(pForHealth => {
+    const parent = pForHealth.parentElement;
+    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
+})
+
+paragraphForHarmony.forEach(ForHarmony => {
+    const parent = ForHarmony.parentElement;
+    const parentOfParent = parent.parentElement; // родитель родителя - это card, который нужно удалить или показать
+    console.log('parentOfParent', parentOfParent);
+})
+
