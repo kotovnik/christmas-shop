@@ -161,6 +161,20 @@ async function getData() {
                 } else  if (item.category === "For Harmony") {
                     modalCardText.classList.add('for-harmony');
                 }
+
+                const modalCardTitle = modalWindow.querySelector('.card-title');
+                modalCardTitle.innerHTML = item.name;
+                const modalCardParagraph = modalWindow.querySelector('.modal-card-text');
+                modalCardParagraph.innerHTML = item.description;
+
+                const superpowerLive = modalWindow.querySelector("#superpower-live");
+                superpowerLive.innerHTML = item.superpowers.live;
+                const superpowerCreate = modalWindow.querySelector("#superpower-create");
+                superpowerCreate.innerHTML = item.superpowers.create;
+                const superpowerLove = modalWindow.querySelector("#superpower-love");
+                superpowerLove.innerHTML = item.superpowers.love;
+                const superpowerDream = modalWindow.querySelector("#superpower-dream");
+                superpowerDream.innerHTML = item.superpowers.dream;
             });
         }
         // console.log('getData: data:', arrayOfCards);
