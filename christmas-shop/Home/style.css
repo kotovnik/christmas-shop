@@ -338,6 +338,9 @@ body {
     background-color: var(--Primary);
     transition: all 0.5s ease-in-out;
 }
+.disabled-btn svg path {
+    stroke: var(--Static-White-40);
+}
 .disabled-btn {
     pointer-events: none;
     cursor: default;
