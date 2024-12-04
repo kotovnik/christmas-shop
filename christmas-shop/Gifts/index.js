@@ -135,7 +135,7 @@ async function getData() {
                     snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
                     snowflakeBox.appendChild(snowflakeModal);
                 }
-                for (k = 0; k < (5 - item.superpowers.live[1]); k += 1) {
+                for (let k = 0; k < (5 - item.superpowers.live[1]); k += 1) {
                     const snowflakeModal = document.createElement('img');
                     snowflakeModal.classList.add("modal-icon");
                     snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
@@ -148,7 +148,7 @@ async function getData() {
                     snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
                     snowflakeBoxCreate.appendChild(snowflakeModal);
                 }
-                for (k = 0; k < (5 - item.superpowers.create[1]); k += 1) {
+                for (let k = 0; k < (5 - item.superpowers.create[1]); k += 1) {
                     const snowflakeModal = document.createElement('img');
                     snowflakeModal.classList.add("modal-icon");
                     snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
@@ -161,7 +161,7 @@ async function getData() {
                     snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
                     snowflakeBoxLove.appendChild(snowflakeModal);
                 }
-                for (k = 0; k < (5 - item.superpowers.love[1]); k += 1) {
+                for (let k = 0; k < (5 - item.superpowers.love[1]); k += 1) {
                     const snowflakeModal = document.createElement('img');
                     snowflakeModal.classList.add("modal-icon");
                     snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
@@ -173,7 +173,7 @@ async function getData() {
                     snowflakeModal.src = "../assets/svg/snowflake-modal.svg";
                     snowflakeBoxDream.appendChild(snowflakeModal);
                 }
-                for (k = 0; k < (5 - item.superpowers.dream[1]); k += 1) {
+                for (let k = 0; k < (5 - item.superpowers.dream[1]); k += 1) {
                     const snowflakeModal = document.createElement('img');
                     snowflakeModal.classList.add("modal-icon");
                     snowflakeModal.src = "../assets/svg/snowflake-opasity-modal.svg";
